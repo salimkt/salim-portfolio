@@ -8,6 +8,8 @@
 <meta name="keywords" content="Software Engineer, AI Engineer, Machine Learning Engineer, LLM Engineer, Generative AI, RAG, AI Agents, Python Developer, FastAPI, Django, Celery, vLLM, Whisper, Speech AI, Kubernetes, MLOps, React, React Native, Full Stack Developer, Kochi, Kerala, India">
 <meta name="author" content="Muhammed Salim K T">
 <meta name="robots" content="index, follow">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151514" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="Muhammed Salim K T · Software Engineer, AI/ML">
 <meta property="og:description" content="Production LLM systems, AI agents, RAG over 10M+ embeddings and speech AI, built in Python and shipped on-prem. Kochi, India.">
 <meta property="og:site_name" content="Muhammed Salim K T">
@@ -18,530 +20,226 @@
 <meta property="og:image" content="https://muhammed-salim.onrender.com/assets/salim.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://muhammed-salim.onrender.com/">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230f766e'/><text x='50%' y='56%' text-anchor='middle' font-family='Arial' font-weight='700' font-size='30' fill='white'>MS</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='8' fill='%231c1b19'/><text x='50%' y='60%' text-anchor='middle' font-family='Georgia,serif' font-size='34' fill='%23fbfaf7'>S</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Muhammed Salim K T","jobTitle":"Software Engineer","description":"Software engineer (AI/ML) with 4+ years of production Python: LLM and RAG systems, AI agents, speech AI, Kubernetes, React and React Native.","url":"https://muhammed-salim.onrender.com/","email":"mailto:mohdsalimkt@gmail.com","image":"https://muhammed-salim.onrender.com/assets/salim.jpg","worksFor":{"@type":"Organization","name":"Netstratum Technologies"},"alumniOf":{"@type":"CollegeOrUniversity","name":"KMEA Engineering College"},"address":{"@type":"PostalAddress","addressLocality":"Kochi","addressRegion":"Kerala","addressCountry":"IN"},"sameAs":["https://github.com/salimkt","https://www.linkedin.com/in/muhammed-salim-k-t-498125165"],"knowsAbout":["Python","FastAPI","Django","Large language models","Generative AI","Retrieval-augmented generation","AI agents","Multi-agent systems","LangGraph","LangChain","Speech recognition","Whisper","vLLM","Redis","Celery","PostgreSQL","Kubernetes","Docker","MLOps","React","React Native","TypeScript","Node.js"],"knowsLanguage":["English","Malayalam","Hindi","Urdu","Arabic"]}
 </script>
 <style>
+/* One reading column, one serif, greys and a single ink accent. */
 :root{
-  --bg:#f7f8fa; --surface:#ffffff; --surface-2:#f0f3f6; --text:#0f172a; --muted:#475569; --faint:#94a3b8;
-  --line:#e2e8f0; --accent:#0f766e; --accent-2:#0e7490; --accent-soft:#ccfbf1; --chip:#eef2f6;
-  --shadow:0 1px 2px rgba(15,23,42,.06),0 8px 24px rgba(15,23,42,.06);
+  --paper:#fbfaf7; --ink:#1c1b19; --body:#3a3833; --soft:#6d6a63; --rule:#e6e2da; --tint:#f3f0ea;
+  --accent:#9c3b1b;
+  --serif:"Source Serif 4",Georgia,"Iowan Old Style",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  color-scheme:light dark;
 }
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --bg:#0b1117; --surface:#111a22; --surface-2:#16212b; --text:#e6edf3; --muted:#a3b3c2; --faint:#64748b;
-    --line:#1f2c38; --accent:#2dd4bf; --accent-2:#38bdf8; --accent-soft:#0f3a37; --chip:#17232e;
-    --shadow:0 1px 2px rgba(0,0,0,.3),0 12px 32px rgba(0,0,0,.35);
-  }
-}
-:root[data-theme="dark"]{
-  --bg:#0b1117; --surface:#111a22; --surface-2:#16212b; --text:#e6edf3; --muted:#a3b3c2; --faint:#64748b;
-  --line:#1f2c38; --accent:#2dd4bf; --accent-2:#38bdf8; --accent-soft:#0f3a37; --chip:#17232e;
-  --shadow:0 1px 2px rgba(0,0,0,.3),0 12px 32px rgba(0,0,0,.35);
+@media (prefers-color-scheme:dark){
+  :root{--paper:#151514; --ink:#ecebe6; --body:#cfccc4; --soft:#97938a; --rule:#2c2b28; --tint:#1d1c1a; --accent:#e08a63}
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:var(--accent);text-decoration:none}
-a:hover{text-decoration:underline}
-h1,h2,h3,p,li{overflow-wrap:anywhere}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-@media (max-width:480px){.wrap{padding:0 16px}}
-header.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
-.brand{font-weight:800;letter-spacing:-.02em;color:var(--text)}
-.brand span{color:var(--accent)}
-.nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0}
-.nav ul a{color:var(--muted);font-weight:500;font-size:14.5px}
-.nav ul a:hover{color:var(--text);text-decoration:none}
-.theme{border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:10px;width:36px;height:36px;cursor:pointer;font-size:16px;flex:none}
-@media (max-width:900px){.nav ul{display:none}}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--body);font:400 18px/1.65 var(--serif);font-optical-sizing:auto;text-rendering:optimizeLegibility}
+.col{max-width:680px;margin:0 auto;padding:0 22px}
+@media (max-width:480px){body{font-size:17px}.col{padding:0 16px}}
+a{color:var(--ink);text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--accent) 55%,transparent);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--accent);text-decoration-color:var(--accent)}
+b,strong{color:var(--ink);font-weight:600}
+p{margin:0 0 1em}
+h1,h2,h3{color:var(--ink);font-weight:600;letter-spacing:-.01em;line-height:1.25}
+h2{font-size:15px;font-family:var(--sans);font-weight:600;letter-spacing:.02em;color:var(--soft);margin:0 0 22px;text-transform:none}
+h3{font-size:21px;margin:0 0 6px}
+code{font-family:var(--mono);font-size:.82em;background:var(--tint);padding:.1em .35em;border-radius:3px}
+.meta{font:400 14px/1.5 var(--sans);color:var(--soft)}
+.mono{font-family:var(--mono);font-size:13px}
 
-.hero{padding-top:64px;padding-bottom:56px}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:6px 12px;border-radius:999px}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 25%,transparent)}
-h1{font-size:clamp(34px,6vw,58px);line-height:1.06;letter-spacing:-.035em;margin:18px 0 14px;font-weight:800}
-h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.lede{font-size:clamp(17px,2.2vw,20px);color:var(--muted);max-width:760px;margin:0}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:12px;font-weight:600;font-size:15px;border:1px solid var(--line);background:var(--surface);color:var(--text);box-shadow:var(--shadow)}
-.btn:hover{text-decoration:none;border-color:var(--accent)}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
-.btn.sm{padding:7px 12px;font-size:13.5px;border-radius:10px;box-shadow:none}
-:root[data-theme="dark"] .btn.primary{color:#04201d}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn.primary{color:#04201d}}
-.hero-grid{display:grid;grid-template-columns:1fr 300px;gap:48px;align-items:center}
-.portrait{position:relative;margin:0}
-.portrait img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:24px;border:1px solid var(--line);box-shadow:var(--shadow)}
-.portrait::before{content:"";position:absolute;inset:-10px -10px 10px 10px;border-radius:28px;background:linear-gradient(135deg,var(--accent),var(--accent-2));opacity:.18;z-index:-1}
-@media (max-width:860px){.hero-grid{grid-template-columns:1fr;gap:28px}.portrait{max-width:220px;order:-1}}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:44px}
-.stat{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow)}
-.stat b{display:block;font-size:26px;letter-spacing:-.02em}
-.stat span{color:var(--muted);font-size:14px}
-@media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+/* top bar */
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:28px 0 0;font:500 15px/1.4 var(--sans)}
+.top .name{color:var(--ink);text-decoration:none;font-weight:600}
+.top nav a{color:var(--soft);text-decoration:none;margin-left:18px}
+.top nav a:hover{color:var(--ink)}
+@media (max-width:560px){.top nav a:not(.cv){display:none}}
 
-section{padding:56px 0;border-top:1px solid var(--line)}
-.sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:22px}
-@media (max-width:760px){.sec-h{flex-direction:column;align-items:flex-start;gap:6px}}
-h2{font-size:clamp(26px,3.4vw,34px);letter-spacing:-.025em;margin:0}
-.sec-h p{color:var(--muted);margin:0;max-width:540px}
-h3{font-size:20px;letter-spacing:-.015em;margin:0 0 6px}
+/* intro */
+.intro{padding:64px 0 40px;display:grid;grid-template-columns:minmax(0,1fr) 112px;gap:28px;align-items:start}
+.intro h1{font-size:clamp(28px,5vw,36px);line-height:1.18;margin:0 0 18px;letter-spacing:-.015em}
+.intro img{width:112px;height:140px;object-fit:cover;border-radius:4px;filter:grayscale(.15)}
+@media (max-width:560px){.intro{grid-template-columns:minmax(0,1fr);padding-top:44px}.intro img{width:88px;height:110px;order:-1}}
+.links{font:400 15px/1.8 var(--sans);display:flex;flex-wrap:wrap;gap:2px 16px}
+.links a{white-space:nowrap}
 
-.about{display:grid;grid-template-columns:1.4fr 1fr;gap:32px}
-@media (max-width:860px){.about{grid-template-columns:1fr}}
-.about p{color:var(--muted);margin:0 0 14px}
-.about p b{color:var(--text)}
-.facts{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:8px 20px;box-shadow:var(--shadow);margin:0}
-.facts div{display:grid;grid-template-columns:110px 1fr;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px}
-.facts div:last-child{border-bottom:0}
-.facts dt{color:var(--faint);font-weight:600}
-.facts dd{margin:0;color:var(--text)}
+section{padding:40px 0;border-top:1px solid var(--rule)}
 
-.flag{background:var(--surface);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
-.flag-top{padding:28px 28px 8px}
-.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
-.flag-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;padding:0 28px 28px}
-@media (max-width:860px){.flag-grid{grid-template-columns:1fr}}
-@media (max-width:760px){.flag-top,.flag-grid{padding-left:18px;padding-right:18px}}
-.flag figure{margin:0;background:#fff;border-radius:14px;border:1px solid var(--line);overflow:hidden;align-self:start}
-figure img{display:block;width:100%;height:auto;cursor:zoom-in}
-figcaption{font-size:13px;color:var(--faint);padding:8px 12px;background:var(--surface-2)}
-ul.points{margin:0;padding-left:18px}
-ul.points li{margin:6px 0;color:var(--muted)}
-ul.points li b{color:var(--text)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.chip{font:500 12.5px/1 "JetBrains Mono",ui-monospace,monospace;background:var(--chip);color:var(--muted);border:1px solid var(--line);padding:7px 9px;border-radius:8px}
+/* work entries */
+.entry{margin:0 0 44px}
+.entry:last-child{margin-bottom:8px}
+.entry .meta{margin:0 0 8px}
+.entry ul{margin:0 0 1em;padding-left:1.1em}
+.entry li{margin:.3em 0}
+.entry li::marker{color:var(--soft)}
+figure{margin:20px 0 8px}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:4px;background:#fff}
+figcaption{font:400 13.5px/1.5 var(--sans);color:var(--soft);margin-top:8px}
+.wide{margin-left:-40px;margin-right:-40px}
+@media (max-width:760px){.wide{margin-left:0;margin-right:0}}
+.aside{border-left:2px solid var(--accent);padding:2px 0 2px 16px;color:var(--ink);font-style:italic;margin:18px 0}
 
-.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-@media (max-width:860px){.cards{grid-template-columns:1fr}}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:var(--shadow);display:flex;flex-direction:column}
-.card .metric{font-size:14px;font-weight:600;color:var(--accent);margin:2px 0 10px}
-.card p{color:var(--muted);margin:0 0 6px}
-.card ul.points{margin:4px 0 0}
-.card figure{margin:14px 0 0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
-.card .chips{margin-top:auto;padding-top:14px}
+/* simple tables / lists */
+table{width:100%;border-collapse:collapse;font:400 14.5px/1.5 var(--sans)}
+td{padding:8px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+td+td{padding-left:16px}
+td.n{font-family:var(--mono);font-size:13px;text-align:right;white-space:nowrap;color:var(--ink)}
+.plain{list-style:none;padding:0;margin:0}
+.plain li{padding:10px 0;border-bottom:1px solid var(--rule)}
+.plain li:last-child{border-bottom:0}
+.status{font:500 12px/1 var(--sans);color:var(--soft);border:1px solid var(--rule);border-radius:3px;padding:3px 6px;margin-left:6px;white-space:nowrap}
+.cv-list dt{font:600 15px/1.4 var(--sans);color:var(--ink);margin-top:16px}
+.cv-list dd{margin:2px 0 0}
+footer{padding:36px 0 56px;border-top:1px solid var(--rule);font:400 14px/1.6 var(--sans);color:var(--soft)}
+footer a{color:var(--soft)}
 
-.proj{display:grid;grid-template-columns:1fr 1fr;gap:28px;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:var(--shadow);margin-bottom:22px}
-.proj:nth-child(even) figure{order:-1}
-@media (max-width:860px){.proj{grid-template-columns:1fr;padding:20px}.proj:nth-child(even) figure{order:0}}
-.proj figure{margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;align-self:start}
-.proj p{color:var(--muted);margin:0 0 10px}
-.proj .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.kv{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0 4px}
-.kv div{background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
-.kv b{display:block;font-size:19px;letter-spacing:-.02em}
-.kv span{font-size:12.5px;color:var(--muted)}
-.evals{width:100%;border-collapse:collapse;font-size:14px}
-.evals td{padding:9px 12px;border-bottom:1px solid var(--line)}
-.evals td:last-child{text-align:right;font-family:"JetBrains Mono",monospace;color:var(--text)}
-.evals tr:last-child td{border-bottom:0}
-.evals td:first-child{color:var(--muted)}
-.evalbox{border:1px solid var(--line);border-radius:14px;background:var(--surface-2);align-self:start;overflow:hidden}
-.evalbox .cap{font-size:13px;color:var(--faint);padding:10px 12px;border-top:1px solid var(--line)}
-
-.principles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-@media (max-width:860px){.principles{grid-template-columns:1fr}}
-.pr{background:var(--surface-2);border:1px solid var(--line);border-radius:16px;padding:20px}
-.pr .n{font:600 13px "JetBrains Mono",monospace;color:var(--accent)}
-.pr p{color:var(--muted);margin:6px 0 0}
-
-.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-@media (max-width:860px){.skills{grid-template-columns:1fr}}
-.sk h4{margin:0 0 10px;font-size:15px}
-.sk .chips{margin-top:0}
-
-.tl{position:relative;margin-left:8px;padding-left:22px;border-left:2px solid var(--line)}
-.tl .item{position:relative;margin-bottom:26px}
-.tl .item::before{content:"";position:absolute;left:-30px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--surface);border:3px solid var(--accent)}
-.tl .when{font-size:13px;color:var(--faint);font-weight:600}
-.tl p{color:var(--muted);margin:4px 0 0}
-.tl ul.points{margin-top:8px}
-.edu{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:10px}
-@media (max-width:860px){.edu{grid-template-columns:1fr}}
-.edu .pr h3{font-size:17px}
-
-.contact{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff;border-radius:24px;padding:36px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
-@media (max-width:760px){.contact{padding:26px}}
-.contact h2{color:#fff}
-.contact p{margin:6px 0 0;opacity:.92}
-.contact .btn{background:#fff;color:#0f172a;border-color:#fff}
-footer{padding:28px 0 48px;color:var(--faint);font-size:14px}
-
-.lb{position:fixed;inset:0;background:rgba(2,6,12,.88);display:none;align-items:center;justify-content:center;padding:20px;z-index:50;cursor:zoom-out}
-.lb img{max-width:100%;max-height:100%;border-radius:10px;background:#fff}
+/* image zoom */
+figure img{cursor:zoom-in}
+.lb{position:fixed;inset:0;background:rgba(10,10,9,.9);display:none;align-items:center;justify-content:center;padding:16px;z-index:9;cursor:zoom-out}
 .lb.on{display:flex}
-.reveal{opacity:0;transform:translateY(12px);transition:opacity .6s ease,transform .6s ease}
-.reveal.in{opacity:1;transform:none}
-@media (prefers-reduced-motion: reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
-@media print{header.nav,.theme,.lb{display:none}.reveal{opacity:1;transform:none}section{break-inside:avoid}}
+.lb img{max-width:100%;max-height:100%;background:#fff;border-radius:4px}
+@media print{.top nav,.lb{display:none}section{break-inside:avoid}body{font-size:12pt}}
 </style>
 </head>
 <body>
-<header class="nav">
-  <div class="wrap">
-    <a class="brand" href="#top">Muhammed Salim<span>.</span></a>
-    <ul>
-      <li><a href="#about">About</a></li>
-      <li><a href="#echo">Echo</a></li>
-      <li><a href="#work">Work</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#oss">Open source</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-    <button class="theme" id="theme" aria-label="Toggle colour theme">◐</button>
-  </div>
+<div class="col">
+
+<header class="top">
+  <a class="name" href="/">Muhammed Salim</a>
+  <nav><a href="#work">Work</a><a href="#projects">Projects</a><a href="#oss">Open source</a><a class="cv" href="assets/Muhammed_Salim_CV.pdf">CV</a></nav>
 </header>
 
-<main id="top">
-  <div class="wrap hero">
-    <div class="hero-grid"><div>
-    <span class="eyebrow">Software Engineer · AI/ML · Kochi, India</span>
-    <h1>I build <span class="grad">production AI systems</span> where the model is the product.</h1>
-    <p class="lede">Software engineer with 4+ years shipping LLM systems to real users: a speech-AI service for a US telephony provider, the multi-agent engine that lets a 12B model do 32B-class work, and RAG over 10M+ embeddings, often on-prem and air-gapped.</p>
-    <div class="cta">
-      <a class="btn primary" href="assets/Muhammed_Salim_CV.pdf" target="_blank" rel="noopener">Download CV</a>
-      <a class="btn" href="mailto:mohdsalimkt@gmail.com">mohdsalimkt@gmail.com</a>
-      <a class="btn" href="https://www.linkedin.com/in/muhammed-salim-k-t-498125165" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn" href="https://github.com/salimkt" target="_blank" rel="noopener">GitHub</a>
-    </div>
-    </div>
-    <figure class="portrait"><img src="assets/salim.jpg" alt="Portrait of Muhammed Salim K T" width="490" height="612"></figure></div>
-    <div class="stats">
-      <div class="stat"><b>12B → 32B</b><span>class work from a smaller model, GPU cluster to one node</span></div>
-      <div class="stat"><b>10M+</b><span>embeddings in production RAG, 10k+ queries/day</span></div>
-      <div class="stat"><b>50k+</b><span>concurrent users on real-time speech services</span></div>
-      <div class="stat"><b>8</b><span>Kubernetes environments incl. two GPU/DGX clusters</span></div>
-    </div>
+<main>
+<div class="intro">
+  <div>
+    <h1>I build production AI systems: speech, agents and retrieval that run inside other companies’ infrastructure.</h1>
+    <p>I’m a software engineer in Kochi, India. Since 2022 I’ve worked at <b>Netstratum Technologies</b>, mostly on software that has to work on-premise and air-gapped, behind a customer’s security review. That shaped how I work: small models first, strict schemas, failover everywhere, and an eval that gates every release.</p>
+    <p class="links"><a href="mailto:mohdsalimkt@gmail.com">mohdsalimkt@gmail.com</a><a href="https://github.com/salimkt">GitHub</a><a href="https://www.linkedin.com/in/muhammed-salim-k-t-498125165">LinkedIn</a><a href="assets/Muhammed_Salim_CV.pdf">CV (PDF)</a></p>
   </div>
+  <img src="assets/salim.jpg" alt="Muhammed Salim K T" width="490" height="612">
+</div>
 
-  <section id="about">
-    <div class="wrap">
-      <div class="sec-h reveal"><h2>About</h2><p>An engineer who ships models into other people's infrastructure and keeps them running.</p></div>
-      <div class="about">
-        <div class="reveal">
-          <p>I'm a software engineer at <b>Netstratum Technologies</b> in Kochi, where I've spent my whole career so far (since June 2022) on production LLM systems. I build the parts that decide whether an AI product actually works: orchestration, retrieval, speech pipelines, model serving and the Kubernetes delivery underneath them.</p>
-          <p>Most of what I ship runs <b>on-premise and air-gapped</b> inside enterprise customers' own infrastructure. It goes through their security reviews and is built to HIPAA-style controls (encryption, RBAC, audit logging), so no customer data leaves their environment. That constraint shaped how I work: small models first, strict schemas, failover everywhere, and evals that gate every release.</p>
-          <p>Outside work I build full products end to end to test ideas quickly. Recent ones are a LangGraph cash-runway agent with CEO approval (<a href="#runway">Runway Sentinel</a>), an AI data analyst (<a href="#datarat">DataRat</a>), a WebGPU home-design and costing platform (<a href="#threex">3xDezine</a>), and an open reference implementation of reliable small-model agents (<a href="#sma">small-model-agents</a>).</p>
-        </div>
-        <dl class="facts reveal">
-          <div><dt>Role</dt><dd>Software Engineer (AI/ML &amp; Full-Stack)</dd></div>
-          <div><dt>Experience</dt><dd>4+ years, all on production AI</dd></div>
-          <div><dt>Based in</dt><dd>Kochi (Ernakulam), Kerala, India</dd></div>
-          <div><dt>Education</dt><dd>B.Tech CSE, KMEA Engineering College (2022)</dd></div>
-          <div><dt>Languages</dt><dd>English (fluent), Malayalam (native), Hindi, Urdu, Arabic (intermediate)</dd></div>
-        </dl>
-      </div>
-    </div>
-  </section>
+<section id="work">
+  <h2>Work</h2>
 
-  <section id="echo">
-    <div class="wrap">
-      <div class="sec-h reveal"><h2>Flagship: Echo</h2><p>Production speech AI for a US hosted-telephony provider's voicemail and call-recording features.</p></div>
-      <article class="flag reveal">
-        <div class="flag-top">
-          <span class="tag">Speech AI · in production</span>
-          <h3>Two flows, two engines, one reliable service</h3>
-        </div>
-        <div class="flag-grid">
-          <div>
-            <ul class="points">
-              <li><b>Voicemail, accuracy-first:</b> NVIDIA Canary, with automatic fallback to Whisper when output is degenerate, and a final failover to the shared vLLM tier.</li>
-              <li><b>Call recordings, throughput-first:</b> Whisper served on vLLM behind a load balancer, Redis priority queues (0–99) with live re-prioritisation, and Celery workers on stateless HA nodes.</li>
-              <li><b>Long audio:</b> 45-minute chunks up to 10 hours, with timestamps kept absolute across chunks; automatic language ID.</li>
-              <li><b>Speaker diarization:</b> Silero VAD per channel for stereo; ECAPA-TDNN embeddings with agglomerative clustering for mono.</li>
-              <li><b>LLM analytics that never block transcription:</b> Gemma summaries and keywords on a separate queue and load balancer, delivered by webhook or polling.</li>
-              <li><b>Operations:</b> hash-based duplicate suppression, per-tenant correction rules, CUDA-error watchdog, fork-safe PyTorch in Celery.</li>
-            </ul>
-            <p style="color:var(--muted);margin-top:14px"><b style="color:var(--text)">Lesson I carry everywhere:</b> a 200 OK isn't success. Validate the model's <i>output</i>, not the status code, and fail over automatically.</p>
-            <div class="chips"><span class="chip">NVIDIA Canary</span><span class="chip">Whisper</span><span class="chip">vLLM</span><span class="chip">FastAPI</span><span class="chip">Celery</span><span class="chip">Redis</span><span class="chip">Cassandra</span><span class="chip">SpeechBrain</span><span class="chip">Silero VAD</span><span class="chip">Gemma</span></div>
-          </div>
-          <figure><img src="assets/echo-architecture.png" alt="Echo architecture: voicemail flow with Canary to Whisper to vLLM failover, call-recording flow with API, Redis priority queue, Celery workers and Whisper on vLLM, and a separate analytics queue with Gemma" loading="lazy"><figcaption>Echo architecture (host and customer names omitted)</figcaption></figure>
-        </div>
-      </article>
-    </div>
-  </section>
+  <article class="entry" id="echo">
+    <h3>Echo: speech AI for a telephony provider</h3>
+    <p class="meta">Production · voicemail and call recordings for a US hosted-telephony provider</p>
+    <p>Two flows with different priorities. Voicemail is accuracy-first: NVIDIA Canary, falling back to Whisper when the transcript comes back degenerate, then to a shared vLLM tier. Call recordings are throughput-first: Whisper on vLLM behind a load balancer, Redis priority queues that can be re-prioritised live, and Celery workers on stateless nodes. Recordings run up to ten hours in 45-minute chunks with timestamps kept absolute, and speakers are separated with Silero VAD (stereo) or ECAPA embeddings and clustering (mono). Summaries and keywords from Gemma run on their own queue so they never hold up a transcript.</p>
+    <p class="aside">The lesson I carry everywhere: a 200 OK isn’t success. Check the model’s output, not the status code, and fail over on that.</p>
+    <figure class="wide"><img src="assets/echo-architecture.png" alt="Echo architecture: voicemail flow with Canary to Whisper to vLLM failover; call-recording flow with API, Redis priority queue, Celery workers and Whisper on vLLM; separate analytics queue with Gemma" loading="lazy"><figcaption>Echo’s two flows and their failover paths. Host and customer names omitted.</figcaption></figure>
+  </article>
 
-  <section id="work">
-    <div class="wrap">
-      <div class="sec-h reveal"><h2>Production work</h2><p>Systems I built at Netstratum for the BlueMesh enterprise AI platform and its customers.</p></div>
-      <div class="cards">
-        <article class="card reveal">
-          <span class="tag">Agents</span>
-          <h3>bm-agent-engine: multi-agent tool calling</h3>
-          <div class="metric">Replaced CrewAI · 12B model doing 32B-class work · GPU cluster → single node</div>
-          <p>I wrote the proprietary engine that now serves all agent traffic on BlueMesh, as a drop-in replacement for the CrewAI-based orchestration. I was the largest contributor to its ~49k lines.</p>
-          <ul class="points">
-            <li><b>73 toolsets</b> behind a registry and manifest system (GitLab, SharePoint / MS Graph, AWS, Azure, BigQuery, Jira, Snowflake, Kafka, Playwright and more), degrading gracefully when a driver is missing.</li>
-            <li>ReAct with tiered escalation, structured delegate / ask / finish steps, and a FAST / SMALL / LARGE / THINKING router over vLLM, Ollama or any OpenAI-compatible endpoint.</li>
-            <li>Kept the live SSE event contract exactly, so the UI cut over with a single config change. Redis-backed concurrency leases handle admission control.</li>
-          </ul>
-          <figure><img src="assets/agent-engine-architecture.png" alt="Agent engine layers: clients, admission and routing, orchestrator, tools, model router, quality" loading="lazy"></figure>
-          <div class="chips"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">vLLM</span><span class="chip">Ollama</span><span class="chip">Redis</span><span class="chip">SSE</span><span class="chip">Kubernetes</span></div>
-        </article>
-        <article class="card reveal">
-          <span class="tag">Retrieval</span>
-          <h3>BlueMesh enterprise RAG</h3>
-          <div class="metric">10M+ embeddings · 10,000+ queries/day · sub-2 s responses · 99.7% uptime</div>
-          <p>An on-premise enterprise chat platform where no customer data leaves the customer's infrastructure. I designed its retrieval pipeline end to end.</p>
-          <ul class="points">
-            <li>Layout-aware ingestion with Docling plus RapidOCR, structure-aware chunking, Sentence-Transformers embeddings and a Cassandra vector schema tuned for similarity search.</li>
-            <li>Hybrid keyword + semantic retrieval with re-ranking: <b>+45% answer accuracy</b> over the bare LLM baseline.</li>
-            <li>FAISS semantic search cut retrieval time by <b>70%</b>. Quantization, batching and caching brought average inference down to <b>1.8 s</b>.</li>
-            <li>An LLM response-quality evaluation framework gates every release.</li>
-          </ul>
-          <div class="chips"><span class="chip">Docling</span><span class="chip">Cassandra Vector</span><span class="chip">pgvector</span><span class="chip">Qdrant</span><span class="chip">FAISS</span><span class="chip">Sentence-Transformers</span></div>
-        </article>
-        <article class="card reveal">
-          <span class="tag">Speech &amp; real-time</span>
-          <h3>Live captions and voice</h3>
-          <div class="metric">94% transcription accuracy · 92% live captions · 50,000+ concurrent users</div>
-          <p>I built the speech stack (Whisper STT, Tacotron2 TTS) and shipped live captioning into a production video-calling product. The real-time side is WebSocket and REST services (FastAPI, Node.js) with event-driven inference workers on RabbitMQ and Kafka.</p>
-          <p>I also shipped on-device background blur with MediaPipe Tasks and a quantized TFLite face detector, keeping mobile inference under <b style="color:var(--text)">30 ms</b>.</p>
-          <div class="chips"><span class="chip">Whisper</span><span class="chip">Tacotron2</span><span class="chip">WebSockets</span><span class="chip">RabbitMQ</span><span class="chip">Kafka</span><span class="chip">MediaPipe</span><span class="chip">TFLite</span></div>
-        </article>
-        <article class="card reveal">
-          <span class="tag">Vision &amp; documents</span>
-          <h3>BlueMesh Vision and document AI</h3>
-          <div class="metric">Vision-language models in production · pluggable OCR into RAG</div>
-          <p>I own a FastAPI service that serves PaddleOCR-VL and Qwen-VL through Transformers, with CUDA device handling and attention-implementation tuning for throughput. It also has image analysis, generation, editing and avatar endpoints.</p>
-          <p>EasyOCR, RapidOCR and PP-OCRv4 ONNX sit behind one interface. Per-document figure understanding turns charts and diagrams into retrievable text. I also fine-tuned LayoutLMv3 for invoice and contract extraction, reaching <b style="color:var(--text)">91% F1</b> on 100K+ documents a month.</p>
-          <div class="chips"><span class="chip">PaddleOCR-VL</span><span class="chip">Qwen-VL</span><span class="chip">Transformers</span><span class="chip">LayoutLMv3</span><span class="chip">ONNX</span></div>
-        </article>
-        <article class="card reveal">
-          <span class="tag">Platform &amp; reliability</span>
-          <h3>Kubernetes delivery and MLOps</h3>
-          <div class="metric">8 environments · 2 GPU/DGX clusters · 5M+ log events/day analysed</div>
-          <p>I'm the leading contributor to a Kustomize-layered manifest tree (config → data → apps → edge) covering the RAG service, agent engine, workflow orchestrator and search, with cert-manager TLS and edge routing. Services also run on GCP Cloud Run with autoscaling, and GitLab CI handles model testing and release.</p>
-          <p>I designed <b style="color:var(--text)">DebugTrail</b>, ML-assisted log analysis using Isolation Forest and LSTM anomaly detection over Grafana LogQL. It cut time to detection by 60% and false positives by 70%. I also built a streaming moderation pipeline (distilled BERT, 50 ms over Kafka) that cut inappropriate content by 85%.</p>
-          <div class="chips"><span class="chip">Kubernetes</span><span class="chip">Kustomize</span><span class="chip">GPU / DGX</span><span class="chip">GitLab CI</span><span class="chip">Prometheus</span><span class="chip">Grafana</span><span class="chip">Cloud Run</span></div>
-        </article>
-        <article class="card reveal">
-          <span class="tag">Enterprise delivery</span>
-          <h3>Customer products and regulated deployments</h3>
-          <div class="metric">OfficeSuite Live for Windstream · NCS: 50,000+ downloads</div>
-          <p>I built <b style="color:var(--text)">OfficeSuite Live</b>, a video-conferencing product, for Windstream Enterprise as a named external client. I also shipped <b style="color:var(--text)">NCS</b>, an enterprise VCaaS platform with 50,000+ downloads across both app stores.</p>
-          <p>I took the AI platform through customers' security reviews: encryption at rest and in transit, RBAC, audit logging, HIPAA frameworks, and multi-tenant rollouts with tenant-aware routing.</p>
-          <div class="chips"><span class="chip">React Native</span><span class="chip">React</span><span class="chip">SIP / VoIP</span><span class="chip">RBAC</span><span class="chip">HIPAA</span></div>
-        </article>
-        <article class="card reveal">
-          <span class="tag">Arabic AI</span>
-          <h3>Arabic LLM fine-tuning</h3>
-          <div class="metric">LoRA / QLoRA · Arabic-aware retrieval</div>
-          <p>I fine-tuned open models for Arabic with Unsloth and PEFT, and built Arabic-aware retrieval (normalisation and hybrid search). I also fine-tuned BERT, T5 and GPT-family models for classification, NER and generation. I read and understand Arabic well, which helps when checking model output for Gulf products.</p>
-          <div class="chips"><span class="chip">Unsloth</span><span class="chip">LoRA</span><span class="chip">QLoRA</span><span class="chip">PEFT</span><span class="chip">Hugging Face</span></div>
-        </article>
-        <article class="card reveal">
-          <span class="tag">Automation</span>
-          <h3>AI ticket triage with human approval (n8n)</h3>
-          <div class="metric">LLM drafts · coded guardrails decide · a human approves risky cases</div>
-          <p>A webhook takes a customer ticket, and an LLM classifies it and drafts a reply as structured JSON. Deterministic rules send refunds, warranty claims, low-confidence and high-value cases to an Approve / Edit / Reject form. I tested it on 8 scenarios, including Arabic and a prompt-injection attempt.</p>
-          <figure><img src="assets/n8n-triage-workflow.png" alt="n8n workflow from webhook through LLM classification and guardrails to auto-reply or human approval" loading="lazy"></figure>
-          <div class="chips"><span class="chip">n8n</span><span class="chip">OpenAI</span><span class="chip">Structured outputs</span><span class="chip">Human-in-the-loop</span></div>
-        </article>
-      </div>
-    </div>
-  </section>
+  <article class="entry">
+    <h3>An agent engine that let a 12B model do a 32B model’s job</h3>
+    <p class="meta">Production · BlueMesh enterprise AI platform</p>
+    <p>I wrote <code>bm-agent-engine</code>, which replaced the platform’s CrewAI orchestration and now serves all of its agent traffic; I’m the largest contributor to its ~49k lines. It runs ReAct with tiered escalation and routes each step across FAST, SMALL, LARGE and THINKING tiers on vLLM, Ollama or any OpenAI-compatible server, over a registry of 73 toolsets (GitLab, SharePoint, AWS, Azure, BigQuery, Jira, Snowflake, Kafka and more). The result: deployments moved from a GPU cluster to a single node. I kept the existing SSE event contract exactly, so the UI switched over with one config change.</p>
+    <figure><img src="assets/agent-engine-architecture.png" alt="Agent engine layers: clients, admission and routing, orchestrator, tools, model router, quality" loading="lazy"><figcaption>Layers of the engine, from admission control down to the model router.</figcaption></figure>
+  </article>
 
-  <section id="projects">
-    <div class="wrap">
-      <div class="sec-h reveal"><h2>Independent projects</h2><p>Products I designed and built end to end, all public on GitHub, three with live demos.</p></div>
+  <article class="entry">
+    <h3>Retrieval over ten million embeddings</h3>
+    <p class="meta">Production · on-premise enterprise chat</p>
+    <p>I designed the retrieval pipeline end to end: layout-aware ingestion with Docling and RapidOCR, structure-aware chunking, Sentence-Transformers embeddings in Cassandra, and hybrid keyword-plus-semantic search with re-ranking. It serves 10,000+ queries a day at about 1.8 seconds, improves answer accuracy by 45% over the bare model, and an evaluation suite gates each release.</p>
+  </article>
 
-      <article class="proj reveal" id="runway">
-        <div>
-          <span class="tag">LangGraph · multi-agent · live demo</span>
-          <h3>Runway Sentinel: a 13-week cash early warning for the CEO</h3>
-          <p>A LangGraph agent graph that rebuilds the CFO's 13-week cash forecast, spots a covenant breach weeks ahead and names the cause, for example "Northwind Retail is paying 7 weeks late: $840K". A <b style="color:var(--text)">planner fans out to receivables, payables and workforce agents</b>, an action planner simulates every lever and picks the cheapest set that fixes the gap, and the graph <b style="color:var(--text)">pauses for the CEO</b> to approve, reject or revise before writing the brief.</p>
-          <p>The LLM routes and writes; LangChain tools do the maths, so every figure is auditable. Any dollar amount in the LLM's brief that isn't in the facts triggers a fallback. Runs are checkpointed in SQLite and resume after a restart. Visitors bring their own Gemini or Claude key, which travels in LangGraph's runtime context and is never stored.</p>
-          <div class="kv"><div><b>7</b><span>graph nodes, 3 in parallel</span></div><div><b>49/49</b><span>eval checks in the CI gate</span></div><div><b>25</b><span>pytest tests</span></div></div>
-          <div class="chips"><span class="chip">LangGraph</span><span class="chip">LangChain</span><span class="chip">Human-in-the-loop</span><span class="chip">Gemini</span><span class="chip">Claude</span><span class="chip">Ollama / vLLM</span><span class="chip">FastAPI</span></div>
-          <div class="links"><a class="btn sm primary" href="https://salimkt.github.io/runway-sentinel/" target="_blank" rel="noopener">Live demo</a><a class="btn sm" href="https://runway-sentinel-api.onrender.com/docs" target="_blank" rel="noopener">API docs</a><a class="btn sm" href="https://github.com/salimkt/runway-sentinel" target="_blank" rel="noopener">GitHub</a></div>
-        </div>
-        <figure><img src="assets/runway-sentinel.jpg" alt="Runway Sentinel dashboard: red risk, covenant breach in week 3, 13-week cash chart with and without the plan, the late-paying customer driving it, and the CEO approval panel" loading="lazy" width="1400" height="875"><figcaption>A late-paying customer drives a week-3 breach; the CEO approves the fix</figcaption></figure>
-      </article>
+  <article class="entry">
+    <h3>Also at work</h3>
+    <ul>
+      <li><b>Speech and live captions</b> in a video-calling product (Whisper, Tacotron2) on WebSocket services that held 50,000+ concurrent users, plus on-device background blur under 30 ms with MediaPipe.</li>
+      <li><b>Document and vision AI:</b> a service for PaddleOCR-VL and Qwen-VL, a pluggable OCR layer feeding retrieval, and LayoutLMv3 tuned to 91% F1 on invoices and contracts.</li>
+      <li><b>Kubernetes delivery</b> across eight environments, including two GPU/DGX clusters and air-gapped customer installs, with Kustomize layers and GitLab CI.</li>
+      <li><b>Arabic LLM fine-tuning</b> with Unsloth and LoRA, and Arabic-aware retrieval. I read Arabic, which helps when checking model output.</li>
+      <li><b>Customer products:</b> OfficeSuite Live for Windstream Enterprise, and NCS, a video platform with 50,000+ downloads.</li>
+    </ul>
+  </article>
+</section>
 
-      <article class="proj reveal" id="datarat">
-        <div>
-          <span class="tag">AI analytics · live demo</span>
-          <h3>DataRat: ask your data anything</h3>
-          <p>Connect a data source and get KPIs, anomalies and forecasts immediately. Ask a question in plain English and a <b style="color:var(--text)">Planner → SQL Engineer → Analyst → Narrator</b> agent pipeline answers with SQL, a chart and an executive summary. The SQL step retries with the error fed back.</p>
-          <p>The LLM is optional: Gemini or Claude output is checked against a schema, and a deterministic rules engine takes over when there's no key or the model fails. A read-only SQL guard, DuckDB file-access lockdown and private-network blocking keep it safe.</p>
-          <div class="kv"><div><b>11</b><span>data connectors</span></div><div><b>4</b><span>cooperating agents</span></div><div><b>122</b><span>backend tests</span></div></div>
-          <div class="chips"><span class="chip">FastAPI</span><span class="chip">DuckDB</span><span class="chip">statsmodels</span><span class="chip">Claude</span><span class="chip">Gemini</span><span class="chip">React</span><span class="chip">Recharts</span></div>
-          <div class="links"><a class="btn sm primary" href="https://salimkt.github.io/DataRat/" target="_blank" rel="noopener">Live demo</a><a class="btn sm" href="https://datarat-api.onrender.com/docs" target="_blank" rel="noopener">API docs</a><a class="btn sm" href="https://github.com/salimkt/DataRat" target="_blank" rel="noopener">GitHub</a></div>
-        </div>
-        <figure><img src="assets/datarat-overview.jpg" alt="DataRat executive dashboard with KPI tiles, anomaly flags and a forecast chart" loading="lazy" width="1400" height="972"><figcaption>Executive overview: KPIs, anomalies and Holt-Winters forecasts</figcaption></figure>
-      </article>
+<section id="projects">
+  <h2>Projects</h2>
 
-      <article class="proj reveal" id="threex">
-        <div>
-          <span class="tag">WebGPU · full stack · Android</span>
-          <h3>3xDezine: design a home, see it in 3D, know what it costs</h3>
-          <p>Draw a 2D floor plan, walk through it in photorealistic <b style="color:var(--text)">WebGPU</b> 3D (three.js r186 with SSGI, SSR, GTAO and TRAA), apply real materials, and get a live INR cost plus a GST-ready quotation.</p>
-          <p>Shared pure engines run on every edit and again on the server: surface costing with wastage and pack rounding, plan rules against the National Building Code 2016, and integer-paise quotations with GST by place of supply. The project includes a Fastify + Drizzle API with OpenAPI 3.1, Supabase with row-level security and 24 edge functions, Razorpay billing with idempotent HMAC-verified webhooks, and a native Kotlin / Compose client.</p>
-          <div class="kv"><div><b>300+</b><span>TypeScript tests</span></div><div><b>136</b><span>pgTAP DB assertions</span></div><div><b>3</b><span>clients: web, API, Android</span></div></div>
-          <div class="chips"><span class="chip">React 19</span><span class="chip">three.js WebGPU</span><span class="chip">Fastify</span><span class="chip">PostgreSQL</span><span class="chip">Supabase</span><span class="chip">Razorpay</span><span class="chip">Kotlin</span></div>
-          <div class="links"><a class="btn sm primary" href="https://salimkt.github.io/3xdezine/" target="_blank" rel="noopener">Live demo</a><a class="btn sm" href="https://github.com/salimkt/3xdezine" target="_blank" rel="noopener">GitHub</a></div>
-        </div>
-        <figure><img src="assets/3xdezine-studio.jpg" alt="3xDezine studio with 2D plan editor, WebGPU 3D view and live cost estimate" loading="lazy" width="1400" height="875"><figcaption>Studio: plan editor, WebGPU 3D view and live estimate</figcaption></figure>
-      </article>
+  <article class="entry" id="runway">
+    <h3><a href="https://salimkt.github.io/runway-sentinel/">Runway Sentinel</a></h3>
+    <p class="meta">2026 · LangGraph, FastAPI · <a href="https://salimkt.github.io/runway-sentinel/">demo</a> · <a href="https://github.com/salimkt/runway-sentinel">code</a></p>
+    <p>A 13-week cash forecast that warns a CEO before the money gets tight. A LangGraph planner fans out to receivables, payables and workforce agents, an action planner simulates every lever and picks the cheapest fix, and the graph stops for the CEO to approve before writing the brief. The model only routes and writes; tools do the maths, and any figure in the brief that isn’t in the facts is rejected. 49 eval checks gate CI.</p>
+    <figure><img src="assets/runway-sentinel.jpg" alt="Runway Sentinel dashboard showing a week-3 covenant breach, the 13-week cash chart and the CEO approval panel" loading="lazy" width="1400" height="875"></figure>
+  </article>
 
-      <article class="proj reveal" id="sma">
-        <div>
-          <span class="tag">Open source · agents · evals</span>
-          <h3>small-model-agents</h3>
-          <p>A dependency-free Python reference implementation of the ideas behind my production orchestrator: <b style="color:var(--text)">give the model less to decide</b>. Every call is a narrow, schema-validated decision, and a violation is quoted back and retried. Requests route across FAST / SMALL / LARGE / THINKING tiers and escalate only on measurable evidence.</p>
-          <p>It works with any OpenAI-compatible server (vLLM, Ollama, llama.cpp) and ships an MCP server (stdio JSON-RPC) over the same tool registry. A mechanical eval harness with a seeded simulated model runs in CI and fails the build if any metric regresses, and there's a test that proves the gate can fail.</p>
-          <div class="chips"><span class="chip">Python</span><span class="chip">MCP</span><span class="chip">Evals</span><span class="chip">GitHub Actions</span><span class="chip">OpenAI-compatible</span></div>
-          <div class="links"><a class="btn sm primary" href="https://github.com/salimkt/small-model-agents" target="_blank" rel="noopener">GitHub</a></div>
-        </div>
-        <div class="evalbox">
-          <table class="evals" aria-label="Committed eval baseline">
-            <tr><td>Tasks (graded mechanically)</td><td>12</td></tr>
-            <tr><td>Pass rate</td><td>1.00</td></tr>
-            <tr><td>Escalation rate</td><td>0.037</td></tr>
-            <tr><td>Schema-violation rate</td><td>0.185</td></tr>
-            <tr><td>Mean model calls</td><td>2.25</td></tr>
-            <tr><td>Tool precision</td><td>0.923</td></tr>
-          </table>
-          <div class="cap">Committed CI baseline (simulated model, seed 7). CI blocks any regression beyond tolerance.</div>
-        </div>
-      </article>
-      <p class="reveal" style="color:var(--muted);margin:0">Also on GitHub: <a href="https://salimkt.github.io/web-share/" target="_blank" rel="noopener">web-share</a>, a peer-to-peer WebRTC file-sharing PWA with encrypted MQTT signalling or offline QR pairing, and <a href="https://github.com/salimkt?tab=repositories" target="_blank" rel="noopener">85+ more repositories →</a></p>
-    </div>
-  </section>
+  <article class="entry" id="datarat">
+    <h3><a href="https://salimkt.github.io/DataRat/">DataRat</a></h3>
+    <p class="meta">2026 · FastAPI, DuckDB, React · <a href="https://salimkt.github.io/DataRat/">demo</a> · <a href="https://github.com/salimkt/DataRat">code</a></p>
+    <p>Point it at a data source and it finds the KPIs, anomalies and a forecast; ask it a question and a planner, SQL, analyst and narrator pipeline answers with a query, a chart and a summary. The LLM is optional: output is schema-checked and a rules engine takes over without a key. Eleven connectors, a read-only SQL guard, 122 backend tests.</p>
+    <figure><img src="assets/datarat-overview.jpg" alt="DataRat dashboard with KPI tiles, anomaly flags and a forecast" loading="lazy" width="1400" height="972"></figure>
+  </article>
 
-  <section id="oss">
-    <div class="wrap">
-      <div class="sec-h reveal"><h2>Open-source contributions</h2><p>Fixes upstream in the tools I run in production.</p></div>
-      <div class="cards">
-        <article class="card reveal">
-          <span class="tag">Celery · 29k★</span>
-          <h3>Log when a prefork worker is recycled</h3>
-          <p>Workers restarted by <code>--max-tasks-per-child</code> were only logged at DEBUG. I added an INFO log with the pid and limit, a unit test and docs.</p>
-          <p><a href="https://github.com/celery/celery/pull/10968" target="_blank" rel="noopener">celery/celery#10968 →</a></p>
-          <div class="chips"><span class="chip">Python</span><span class="chip">Celery</span><span class="chip">In review</span></div>
-        </article>
-        <article class="card reveal">
-          <span class="tag">PaddleOCR · 92k★</span>
-          <h3>MCP server and doc2md fixes</h3>
-          <p>Three fixes: absolute paths misread as Base64 in the MCP server, tool calls failing without an MCP session, and Word Heading 7–9 producing invalid Markdown.</p>
-          <p><a href="https://github.com/PaddlePaddle/PaddleOCR/pull/18416" target="_blank" rel="noopener">#18416</a> · <a href="https://github.com/PaddlePaddle/PaddleOCR/pull/18417" target="_blank" rel="noopener">#18417</a> · <a href="https://github.com/PaddlePaddle/PaddleOCR/pull/18418" target="_blank" rel="noopener">#18418</a></p>
-          <div class="chips"><span class="chip">MCP</span><span class="chip">OCR</span><span class="chip">In review</span></div>
-        </article>
-        <article class="card reveal">
-          <span class="tag">vLLM · 95k★</span>
-          <h3>Multi-channel audio reduction (design)</h3>
-          <p>Proposed how <code>channel_reduction</code> should group channels when downmixing audio for Whisper-style serving; a tested fix is ready pending maintainer feedback.</p>
-          <p><a href="https://github.com/vllm-project/vllm/issues/55986" target="_blank" rel="noopener">vllm-project/vllm#55986 →</a></p>
-          <div class="chips"><span class="chip">Speech</span><span class="chip">vLLM</span><span class="chip">Proposed</span></div>
-        </article>
-        <article class="card reveal">
-          <span class="tag">silero-vad · 10k★</span>
-          <h3>Asymmetric speech padding (design)</h3>
-          <p>Proposed separate start and end padding so VAD segment boundaries can be corrected in opposite directions, from my production speech chunking.</p>
-          <p><a href="https://github.com/snakers4/silero-vad/issues/798" target="_blank" rel="noopener">snakers4/silero-vad#798 →</a></p>
-          <div class="chips"><span class="chip">VAD</span><span class="chip">Speech</span><span class="chip">Proposed</span></div>
-        </article>
-      </div>
-    </div>
-  </section>
+  <article class="entry" id="threex">
+    <h3><a href="https://salimkt.github.io/3xdezine/">3xDezine</a></h3>
+    <p class="meta">2026 · React, three.js WebGPU, Fastify, Kotlin · <a href="https://salimkt.github.io/3xdezine/">demo</a> · <a href="https://github.com/salimkt/3xdezine">code</a></p>
+    <p>Draw a floor plan, walk through it in WebGPU 3D, and get a live cost and a GST-ready quote. The costing, building-code and quotation engines are shared by the browser and the server, money is kept in integer paise, and payments use idempotent, signature-checked webhooks. 300+ tests and 136 database assertions; there’s a native Android client too.</p>
+    <figure><img src="assets/3xdezine-studio.jpg" alt="3xDezine studio with plan editor, 3D view and cost estimate" loading="lazy" width="1400" height="875"></figure>
+  </article>
 
-  <section id="approach">
-    <div class="wrap">
-      <div class="sec-h reveal"><h2>How I build AI products</h2><p>Three principles from shipping systems that real people depend on.</p></div>
-      <div class="principles">
-        <div class="pr reveal"><div class="n">01</div><h3>Treat model output as untrusted</h3><p>Structured outputs, validation and guardrails in code, and a human in the loop for high-risk actions. Rules decide; the model reads and writes.</p></div>
-        <div class="pr reveal"><div class="n">02</div><h3>Design for cost and failure</h3><p>Return fast, queue behind, put model tiers behind load balancers with failover, and route to small models first, escalating only when needed.</p></div>
-        <div class="pr reveal"><div class="n">03</div><h3>Measure everything</h3><p>Every change ships with an eval set and a CI regression gate. I track recall, latency and cost per request, so quality is provable, not anecdotal.</p></div>
-      </div>
-    </div>
-  </section>
+  <article class="entry" id="sma">
+    <h3><a href="https://github.com/salimkt/small-model-agents">small-model-agents</a></h3>
+    <p class="meta">Open source · Python, no dependencies</p>
+    <p>The idea behind my production engine, written down: give the model less to decide. Every call is a narrow, schema-checked decision; violations are quoted back and retried; requests escalate to bigger models only on evidence. It ships an MCP server and an eval harness whose CI gate fails the build on any regression, with a test proving the gate can fail.</p>
+    <table aria-label="Committed eval baseline">
+      <tr><td>Pass rate, 12 mechanically graded tasks</td><td class="n">1.00</td></tr>
+      <tr><td>Escalation rate</td><td class="n">0.037</td></tr>
+      <tr><td>Tool precision</td><td class="n">0.923</td></tr>
+      <tr><td>Mean model calls per task</td><td class="n">2.25</td></tr>
+    </table>
+  </article>
 
-  <section id="skills">
-    <div class="wrap">
-      <div class="sec-h reveal"><h2>Skills</h2><p>Hands-on and used in production unless noted.</p></div>
-      <div class="skills">
-        <div class="sk reveal"><h4>Agentic systems</h4><div class="chips"><span class="chip">Multi-agent orchestration</span><span class="chip">Tool calling</span><span class="chip">ReAct + escalation</span><span class="chip">Model routing</span><span class="chip">MCP</span><span class="chip">LangGraph</span><span class="chip">CrewAI</span><span class="chip">LangChain</span><span class="chip">Human-in-the-loop</span><span class="chip">SSE streaming</span></div></div>
-        <div class="sk reveal"><h4>LLMs &amp; RAG</h4><div class="chips"><span class="chip">RAG design</span><span class="chip">Hybrid search</span><span class="chip">Re-ranking</span><span class="chip">LlamaIndex</span><span class="chip">Evals &amp; regression gates</span><span class="chip">Prompt engineering</span><span class="chip">Unsloth</span><span class="chip">LoRA / QLoRA</span><span class="chip">Quantization</span></div></div>
-        <div class="sk reveal"><h4>Model serving</h4><div class="chips"><span class="chip">vLLM</span><span class="chip">Ollama</span><span class="chip">Transformers</span><span class="chip">PyTorch</span><span class="chip">On-prem / air-gapped</span><span class="chip">Failover tiers</span><span class="chip">Batching &amp; caching</span></div></div>
-        <div class="sk reveal"><h4>Speech &amp; vision</h4><div class="chips"><span class="chip">NVIDIA Canary</span><span class="chip">Whisper</span><span class="chip">Diarization</span><span class="chip">SpeechBrain</span><span class="chip">Tacotron2</span><span class="chip">PaddleOCR-VL</span><span class="chip">Qwen-VL</span><span class="chip">LayoutLMv3</span><span class="chip">MediaPipe</span></div></div>
-        <div class="sk reveal"><h4>Data &amp; vectors</h4><div class="chips"><span class="chip">Cassandra Vector</span><span class="chip">pgvector</span><span class="chip">Qdrant</span><span class="chip">FAISS</span><span class="chip">Pinecone</span><span class="chip">PostgreSQL</span><span class="chip">DuckDB</span><span class="chip">MongoDB</span><span class="chip">Redis</span></div></div>
-        <div class="sk reveal"><h4>Backend</h4><div class="chips"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">Django</span><span class="chip">Flask</span><span class="chip">Celery</span><span class="chip">RabbitMQ</span><span class="chip">Kafka</span><span class="chip">WebSockets</span><span class="chip">Node.js</span><span class="chip">Fastify</span></div></div>
-        <div class="sk reveal"><h4>Platform</h4><div class="chips"><span class="chip">Kubernetes</span><span class="chip">Kustomize</span><span class="chip">Docker</span><span class="chip">GPU / DGX</span><span class="chip">GCP Cloud Run</span><span class="chip">Vertex AI</span><span class="chip">GitLab CI</span><span class="chip">GitHub Actions</span><span class="chip">Prometheus</span><span class="chip">Grafana</span></div></div>
-        <div class="sk reveal"><h4>Frontend &amp; mobile</h4><div class="chips"><span class="chip">TypeScript</span><span class="chip">React</span><span class="chip">React Native</span><span class="chip">three.js / WebGPU</span><span class="chip">Kotlin / Compose</span></div></div>
-        <div class="sk reveal"><h4>Integrations</h4><div class="chips"><span class="chip">n8n</span><span class="chip">Supabase</span><span class="chip">Razorpay</span><span class="chip">WhatsApp Business API</span><span class="chip">SIP / VoIP</span><span class="chip">MS Graph</span></div></div>
-      </div>
-    </div>
-  </section>
+  <p>Smaller things: <a href="https://salimkt.github.io/brand-pulse/">Brand Pulse</a>, a phone-first browser agent on Browserbase and Gemini; <a href="https://salimkt.github.io/web-share/">web-share</a>, peer-to-peer file sharing over WebRTC. The rest is on <a href="https://github.com/salimkt">GitHub</a>.</p>
+</section>
 
-  <section id="experience">
-    <div class="wrap">
-      <div class="sec-h reveal"><h2>Experience</h2></div>
-      <div class="tl">
-        <div class="item reveal"><div class="when">Jun 2022 – present · Ernakulam, Kerala</div><h3>Software Engineer (AI/ML &amp; Full-Stack) · Netstratum Technologies</h3>
-          <p>Production LLM, speech and document-AI systems for the BlueMesh on-prem AI platform and its enterprise customers.</p>
-          <ul class="points">
-            <li>Built <b>Echo</b>, speech AI for a US hosted-telephony provider (Canary + Whisper on vLLM, failover, diarization, LLM summaries).</li>
-            <li>Authored <b>bm-agent-engine</b>, which replaced CrewAI and let a 12B model do 32B-class work on a single node.</li>
-            <li>Designed BlueMesh RAG over 10M+ embeddings at 10k+ queries/day, with +45% accuracy, 1.8 s latency and 99.7% uptime.</li>
-            <li>Own Kubernetes delivery across 8 environments, including two GPU/DGX clusters, and air-gapped customer installs.</li>
-            <li>Shipped speech, live captions and VCaaS products (OfficeSuite Live for Windstream; NCS with 50k+ downloads).</li>
-          </ul>
-        </div>
-      </div>
-      <div class="sec-h reveal" style="margin-top:40px"><h2>Education &amp; certifications</h2></div>
-      <div class="edu">
-        <div class="pr reveal"><div class="n">2018 – 2022</div><h3>B.Tech, Computer Science &amp; Engineering</h3><p>KMEA Engineering College, Aluva (APJ Abdul Kalam Technological University) · CGPA 7.53 / 10</p></div>
-        <div class="pr reveal"><div class="n">Certifications</div><h3>Cloud, deep learning &amp; RPA</h3><p>Architecting with Google Compute Engine (Google Cloud, 6 courses) · Fundamentals of Deep Learning (NVIDIA DLI) · Robotic Process Automation (UiPath)</p></div>
-        <div class="pr reveal"><div class="n">Languages</div><h3>Five, plus Arabic</h3><p>English (fluent) · Malayalam (native) · Hindi · Urdu · Arabic (intermediate: reading and comprehension)</p></div>
-      </div>
-    </div>
-  </section>
+<section id="oss">
+  <h2>Open source</h2>
+  <ul class="plain">
+    <li><a href="https://github.com/celery/celery/pull/10968">Celery: log when a prefork worker is recycled</a><span class="status">in review</span><br><span class="meta">Restarts from <code>--max-tasks-per-child</code> were only logged at DEBUG.</span></li>
+    <li>PaddleOCR: MCP server and doc2md fixes, <a href="https://github.com/PaddlePaddle/PaddleOCR/pull/18416">#18416</a>, <a href="https://github.com/PaddlePaddle/PaddleOCR/pull/18417">#18417</a>, <a href="https://github.com/PaddlePaddle/PaddleOCR/pull/18418">#18418</a><span class="status">in review</span><br><span class="meta">Paths misread as Base64, calls failing without a session, invalid Markdown for deep headings.</span></li>
+    <li><a href="https://github.com/vllm-project/vllm/issues/55986">vLLM: how multi-channel audio should be downmixed for Whisper</a><span class="status">proposed</span></li>
+    <li><a href="https://github.com/snakers4/silero-vad/issues/798">silero-vad: separate start and end speech padding</a><span class="status">proposed</span></li>
+  </ul>
+</section>
 
-  <section>
-    <div class="wrap">
-      <div class="contact reveal" id="contact">
-        <div>
-          <h2>Let's build your AI core.</h2>
-          <p>Questions about my work or open-source projects? Email me.</p>
-        </div>
-        <div class="cta" style="margin:0">
-          <a class="btn" href="mailto:mohdsalimkt@gmail.com">Email me</a>
-          <a class="btn" href="https://www.linkedin.com/in/muhammed-salim-k-t-498125165" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="btn" href="assets/Muhammed_Salim_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
-        </div>
-      </div>
-    </div>
-  </section>
+<section id="about">
+  <h2>Background</h2>
+  <dl class="cv-list">
+    <dt>Software Engineer, AI/ML and full-stack · Netstratum Technologies</dt>
+    <dd class="meta">June 2022 – present · Kochi</dd>
+    <dt>B.Tech, Computer Science · KMEA Engineering College</dt>
+    <dd class="meta">2018 – 2022 · APJ Abdul Kalam Technological University</dd>
+    <dt>Certifications</dt>
+    <dd class="meta">Architecting with Google Compute Engine (Google Cloud) · Fundamentals of Deep Learning (NVIDIA) · Robotic Process Automation (UiPath)</dd>
+    <dt>Languages</dt>
+    <dd class="meta">English, Malayalam (native), Hindi, Urdu; Arabic reading and comprehension</dd>
+  </dl>
+  <p style="margin-top:24px">Day to day I work in Python (FastAPI, Celery, PyTorch), vLLM and Ollama, PostgreSQL, Redis and Cassandra, Kubernetes, and TypeScript with React and React Native when a product needs a front end.</p>
+</section>
 </main>
 
-<footer><div class="wrap">© <span id="yr"></span> Muhammed Salim K T · Kochi, India · <a href="https://github.com/salimkt">github.com/salimkt</a></div></footer>
+<footer>
+  Muhammed Salim K T · Kochi, India · <a href="mailto:mohdsalimkt@gmail.com">mohdsalimkt@gmail.com</a>
+</footer>
+</div>
 
 <div class="lb" id="lb" role="dialog" aria-label="Image preview"><img alt=""></div>
-
 <script>
 (function(){
-  var root=document.documentElement,btn=document.getElementById('theme');
-  try{var s=localStorage.getItem('theme');if(s)root.setAttribute('data-theme',s)}catch(e){}
-  btn.addEventListener('click',function(){
-    var dark=root.getAttribute('data-theme')?root.getAttribute('data-theme')==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
-    var next=dark?'light':'dark';root.setAttribute('data-theme',next);
-    try{localStorage.setItem('theme',next)}catch(e){}
-  });
-  document.getElementById('yr').textContent=new Date().getFullYear();
   var lb=document.getElementById('lb'),li=lb.querySelector('img');
   document.querySelectorAll('figure img').forEach(function(im){im.addEventListener('click',function(){li.src=im.src;li.alt=im.alt;lb.classList.add('on')})});
   lb.addEventListener('click',function(){lb.classList.remove('on')});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('on')});
-  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.08}):null;
-  document.querySelectorAll('.reveal').forEach(function(el){io?io.observe(el):el.classList.add('in')});
 })();
 </script>
 </body>
