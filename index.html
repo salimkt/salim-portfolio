@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Muhammed Salim K T","jobTitle":"Software Engineer","description":"Software engineer (AI/ML) with 4+ years of production Python: LLM and RAG systems, AI agents, speech AI, Kubernetes, React and React Native.","url":"https://muhammed-salim.onrender.com/","email":"mailto:mohdsalimkt@gmail.com","image":"https://muhammed-salim.onrender.com/assets/salim.jpg","worksFor":{"@type":"Organization","name":"Netstratum Technologies"},"alumniOf":{"@type":"CollegeOrUniversity","name":"KMEA Engineering College"},"address":{"@type":"PostalAddress","addressLocality":"Kochi","addressRegion":"Kerala","addressCountry":"IN"},"sameAs":["https://github.com/salimkt","https://www.linkedin.com/in/muhammed-salim-k-t-498125165"],"knowsAbout":["Python","FastAPI","Django","Large language models","Generative AI","Retrieval-augmented generation","AI agents","Multi-agent systems","LangGraph","LangChain","Speech recognition","Whisper","vLLM","Redis","Celery","PostgreSQL","Kubernetes","Docker","MLOps","React","React Native","TypeScript","Node.js"],"knowsLanguage":["English","Malayalam","Hindi","Urdu","Arabic"]}
+{"@context":"https://schema.org","@type":"Person","name":"Muhammed Salim K T","jobTitle":"Software Engineer","description":"Software engineer (AI/ML) with 4+ years of production Python: LLM and RAG systems, AI agents, speech AI, Kubernetes, React and React Native.","url":"https://muhammed-salim.onrender.com/","email":"mailto:mohdsalimkt@gmail.com","image":"https://muhammed-salim.onrender.com/assets/salim.jpg","alumniOf":{"@type":"CollegeOrUniversity","name":"KMEA Engineering College"},"address":{"@type":"PostalAddress","addressLocality":"Kochi","addressRegion":"Kerala","addressCountry":"IN"},"sameAs":["https://github.com/salimkt","https://www.linkedin.com/in/muhammed-salim-k-t-498125165"],"knowsAbout":["Python","FastAPI","Django","Large language models","Generative AI","Retrieval-augmented generation","AI agents","Multi-agent systems","LangGraph","LangChain","Speech recognition","Whisper","vLLM","Redis","Celery","PostgreSQL","Kubernetes","Docker","MLOps","React","React Native","TypeScript","Node.js"],"knowsLanguage":["English","Malayalam","Hindi","Urdu","Arabic"]}
 </script>
 <style>
 /* One reading column, one serif, greys and a single ink accent. */
@@ -114,15 +114,15 @@ figure img{cursor:zoom-in}
 
 <header class="top">
   <a class="name" href="/">Muhammed Salim</a>
-  <nav><a href="#work">Work</a><a href="#projects">Projects</a><a href="#oss">Open source</a><a class="cv" href="assets/Muhammed_Salim_CV.pdf">CV</a></nav>
+  <nav><a href="#work">Work</a><a href="#projects">Projects</a><a href="#oss">Open source</a><a class="cv" href="mailto:mohdsalimkt@gmail.com?subject=CV%20request">Contact</a></nav>
 </header>
 
 <main>
 <div class="intro">
   <div>
     <h1>I build production AI systems: speech, agents and retrieval that run inside other companies’ infrastructure.</h1>
-    <p>I’m a software engineer in Kochi, India. Since 2022 I’ve worked at <b>Netstratum Technologies</b>, mostly on software that has to work on-premise and air-gapped, behind a customer’s security review. That shaped how I work: small models first, strict schemas, failover everywhere, and an eval that gates every release.</p>
-    <p class="links"><a href="mailto:mohdsalimkt@gmail.com">mohdsalimkt@gmail.com</a><a href="https://github.com/salimkt">GitHub</a><a href="https://www.linkedin.com/in/muhammed-salim-k-t-498125165">LinkedIn</a><a href="assets/Muhammed_Salim_CV.pdf">CV (PDF)</a></p>
+    <p>I’m a software engineer in Kochi, India. Since 2022 I’ve built AI products at an enterprise software company there, mostly software that has to run on-premise and air-gapped, behind a customer’s security review. That shaped how I work: small models first, strict schemas, failover everywhere, and an eval that gates every release.</p>
+    <p class="links"><a href="mailto:mohdsalimkt@gmail.com">mohdsalimkt@gmail.com</a><a href="https://github.com/salimkt">GitHub</a><a href="https://www.linkedin.com/in/muhammed-salim-k-t-498125165">LinkedIn</a><span class="meta">CV on request</span></p>
   </div>
   <img src="assets/salim.jpg" alt="Muhammed Salim K T" width="490" height="612">
 </div>
@@ -130,18 +130,18 @@ figure img{cursor:zoom-in}
 <section id="work">
   <h2>Work</h2>
 
-  <article class="entry" id="echo">
-    <h3>Echo: speech AI for a telephony provider</h3>
+  <article class="entry" id="speech">
+    <h3>Speech AI for a telephony provider</h3>
     <p class="meta">Production · voicemail and call recordings for a US hosted-telephony provider</p>
     <p>Two flows with different priorities. Voicemail is accuracy-first: NVIDIA Canary, falling back to Whisper when the transcript comes back degenerate, then to a shared vLLM tier. Call recordings are throughput-first: Whisper on vLLM behind a load balancer, Redis priority queues that can be re-prioritised live, and Celery workers on stateless nodes. Recordings run up to ten hours in 45-minute chunks with timestamps kept absolute, and speakers are separated with Silero VAD (stereo) or ECAPA embeddings and clustering (mono). Summaries and keywords from Gemma run on their own queue so they never hold up a transcript.</p>
     <p class="aside">The lesson I carry everywhere: a 200 OK isn’t success. Check the model’s output, not the status code, and fail over on that.</p>
-    <figure class="wide"><img src="assets/echo-architecture.png" alt="Echo architecture: voicemail flow with Canary to Whisper to vLLM failover; call-recording flow with API, Redis priority queue, Celery workers and Whisper on vLLM; separate analytics queue with Gemma" loading="lazy"><figcaption>Echo’s two flows and their failover paths. Host and customer names omitted.</figcaption></figure>
+    <figure class="wide"><img src="assets/speech-architecture.png" alt="Speech service architecture: voicemail flow with Canary to Whisper to vLLM failover; call-recording flow with API, Redis priority queue, Celery workers and Whisper on vLLM; separate analytics queue with Gemma" loading="lazy"><figcaption>The two flows and their failover paths.</figcaption></figure>
   </article>
 
   <article class="entry">
     <h3>An agent engine that let a 12B model do a 32B model’s job</h3>
-    <p class="meta">Production · BlueMesh enterprise AI platform</p>
-    <p>I wrote <code>bm-agent-engine</code>, which replaced the platform’s CrewAI orchestration and now serves all of its agent traffic; I’m the largest contributor to its ~49k lines. It runs ReAct with tiered escalation and routes each step across FAST, SMALL, LARGE and THINKING tiers on vLLM, Ollama or any OpenAI-compatible server, over a registry of 73 toolsets (GitLab, SharePoint, AWS, Azure, BigQuery, Jira, Snowflake, Kafka and more). The result: deployments moved from a GPU cluster to a single node. I kept the existing SSE event contract exactly, so the UI switched over with one config change.</p>
+    <p class="meta">Production · on-premise enterprise AI platform</p>
+    <p>I wrote the platform’s agent engine, which replaced its CrewAI orchestration and now serves all of its agent traffic; I’m the largest contributor to its ~49k lines. It runs ReAct with tiered escalation and routes each step across FAST, SMALL, LARGE and THINKING tiers on vLLM, Ollama or any OpenAI-compatible server, over a registry of 73 toolsets (GitLab, SharePoint, AWS, Azure, BigQuery, Jira, Snowflake, Kafka and more). The result: deployments moved from a GPU cluster to a single node. I kept the existing SSE event contract exactly, so the UI switched over with one config change.</p>
     <figure><img src="assets/agent-engine-architecture.png" alt="Agent engine layers: clients, admission and routing, orchestrator, tools, model router, quality" loading="lazy"><figcaption>Layers of the engine, from admission control down to the model router.</figcaption></figure>
   </article>
 
@@ -158,7 +158,7 @@ figure img{cursor:zoom-in}
       <li><b>Document and vision AI:</b> a service for PaddleOCR-VL and Qwen-VL, a pluggable OCR layer feeding retrieval, and LayoutLMv3 tuned to 91% F1 on invoices and contracts.</li>
       <li><b>Kubernetes delivery</b> across eight environments, including two GPU/DGX clusters and air-gapped customer installs, with Kustomize layers and GitLab CI.</li>
       <li><b>Arabic LLM fine-tuning</b> with Unsloth and LoRA, and Arabic-aware retrieval. I read Arabic, which helps when checking model output.</li>
-      <li><b>Customer products:</b> OfficeSuite Live for Windstream Enterprise, and NCS, a video platform with 50,000+ downloads.</li>
+      <li><b>Customer products:</b> a video-conferencing product for a US enterprise telecom, and a video platform app with 50,000+ downloads.</li>
     </ul>
   </article>
 </section>
@@ -215,7 +215,7 @@ figure img{cursor:zoom-in}
 <section id="about">
   <h2>Background</h2>
   <dl class="cv-list">
-    <dt>Software Engineer, AI/ML and full-stack · Netstratum Technologies</dt>
+    <dt>Software Engineer, AI/ML and full-stack · enterprise AI software company</dt>
     <dd class="meta">June 2022 – present · Kochi</dd>
     <dt>B.Tech, Computer Science · KMEA Engineering College</dt>
     <dd class="meta">2018 – 2022 · APJ Abdul Kalam Technological University</dd>

@@ -1,9 +1,9 @@
 # Muhammed Salim K T: portfolio
 
-Static personal site: production voice AI (Echo), multi-agent engine, RAG at 10M+ embeddings, Arabic LLM work.
+Static personal site: production speech AI, a multi-agent engine, retrieval at 10M+ embeddings, independent projects.
 
 - `index.html`: the whole site (no build step)
-- `assets/`: diagrams and CV
+- `assets/`: diagrams and screenshots (the CV is shared on request, not published)
 - `render.yaml`: Render static-site blueprint
 
 Deploy: [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/salimkt/salim-portfolio)
