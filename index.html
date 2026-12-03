@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Muhammed Salim K T","jobTitle":"Software Engineer","description":"Software engineer (AI/ML) with 4+ years of production Python: LLM and RAG systems, AI agents, speech AI, Kubernetes, React and React Native.","url":"https://muhammed-salim.onrender.com/","email":"mailto:mohdsalimkt@gmail.com","image":"https://muhammed-salim.onrender.com/assets/salim.jpg","worksFor":{"@type":"Organization","name":"Netstratum Technologies"},"alumniOf":{"@type":"CollegeOrUniversity","name":"KMEA Engineering College"},"address":{"@type":"PostalAddress","addressLocality":"Kochi","addressRegion":"Kerala","addressCountry":"IN"},"sameAs":["https://github.com/salimkt","https://www.linkedin.com/in/muhammed-salim-k-t-498125165"],"knowsAbout":["Python","FastAPI","Django","Large language models","Generative AI","Retrieval-augmented generation","AI agents","Multi-agent systems","Speech recognition","Whisper","vLLM","Redis","Celery","PostgreSQL","Kubernetes","Docker","MLOps","React","React Native","TypeScript","Node.js"],"knowsLanguage":["English","Malayalam","Hindi","Urdu","Arabic"]}
+{"@context":"https://schema.org","@type":"Person","name":"Muhammed Salim K T","jobTitle":"Software Engineer","description":"Software engineer (AI/ML) with 4+ years of production Python: LLM and RAG systems, AI agents, speech AI, Kubernetes, React and React Native.","url":"https://muhammed-salim.onrender.com/","email":"mailto:mohdsalimkt@gmail.com","image":"https://muhammed-salim.onrender.com/assets/salim.jpg","worksFor":{"@type":"Organization","name":"Netstratum Technologies"},"alumniOf":{"@type":"CollegeOrUniversity","name":"KMEA Engineering College"},"address":{"@type":"PostalAddress","addressLocality":"Kochi","addressRegion":"Kerala","addressCountry":"IN"},"sameAs":["https://github.com/salimkt","https://www.linkedin.com/in/muhammed-salim-k-t-498125165"],"knowsAbout":["Python","FastAPI","Django","Large language models","Generative AI","Retrieval-augmented generation","AI agents","Multi-agent systems","LangGraph","LangChain","Speech recognition","Whisper","vLLM","Redis","Celery","PostgreSQL","Kubernetes","Docker","MLOps","React","React Native","TypeScript","Node.js"],"knowsLanguage":["English","Malayalam","Hindi","Urdu","Arabic"]}
 </script>
 <style>
 :root{
@@ -228,7 +228,7 @@ footer{padding:28px 0 48px;color:var(--faint);font-size:14px}
         <div class="reveal">
           <p>I'm a software engineer at <b>Netstratum Technologies</b> in Kochi, where I've spent my whole career so far (since June 2022) on production LLM systems. I build the parts that decide whether an AI product actually works: orchestration, retrieval, speech pipelines, model serving and the Kubernetes delivery underneath them.</p>
           <p>Most of what I ship runs <b>on-premise and air-gapped</b> inside enterprise customers' own infrastructure. It goes through their security reviews and is built to HIPAA-style controls (encryption, RBAC, audit logging), so no customer data leaves their environment. That constraint shaped how I work: small models first, strict schemas, failover everywhere, and evals that gate every release.</p>
-          <p>Outside work I build full products end to end to test ideas quickly. Recent ones are an AI data analyst (<a href="#datarat">DataRat</a>), a WebGPU home-design and costing platform (<a href="#threex">3xDezine</a>), and an open reference implementation of reliable small-model agents (<a href="#sma">small-model-agents</a>).</p>
+          <p>Outside work I build full products end to end to test ideas quickly. Recent ones are a LangGraph cash-runway agent with CEO approval (<a href="#runway">Runway Sentinel</a>), an AI data analyst (<a href="#datarat">DataRat</a>), a WebGPU home-design and costing platform (<a href="#threex">3xDezine</a>), and an open reference implementation of reliable small-model agents (<a href="#sma">small-model-agents</a>).</p>
         </div>
         <dl class="facts reveal">
           <div><dt>Role</dt><dd>Software Engineer (AI/ML &amp; Full-Stack)</dd></div>
@@ -351,7 +351,20 @@ footer{padding:28px 0 48px;color:var(--faint);font-size:14px}
 
   <section id="projects">
     <div class="wrap">
-      <div class="sec-h reveal"><h2>Independent projects</h2><p>Products I designed and built end to end, all public on GitHub, two with live demos.</p></div>
+      <div class="sec-h reveal"><h2>Independent projects</h2><p>Products I designed and built end to end, all public on GitHub, three with live demos.</p></div>
+
+      <article class="proj reveal" id="runway">
+        <div>
+          <span class="tag">LangGraph · multi-agent · live demo</span>
+          <h3>Runway Sentinel: a 13-week cash early warning for the CEO</h3>
+          <p>A LangGraph agent graph that rebuilds the CFO's 13-week cash forecast, spots a covenant breach weeks ahead and names the cause, for example "Northwind Retail is paying 7 weeks late: $840K". A <b style="color:var(--text)">planner fans out to receivables, payables and workforce agents</b>, an action planner simulates every lever and picks the cheapest set that fixes the gap, and the graph <b style="color:var(--text)">pauses for the CEO</b> to approve, reject or revise before writing the brief.</p>
+          <p>The LLM routes and writes; LangChain tools do the maths, so every figure is auditable. Any dollar amount in the LLM's brief that isn't in the facts triggers a fallback. Runs are checkpointed in SQLite and resume after a restart. Visitors bring their own Gemini or Claude key, which travels in LangGraph's runtime context and is never stored.</p>
+          <div class="kv"><div><b>7</b><span>graph nodes, 3 in parallel</span></div><div><b>49/49</b><span>eval checks in the CI gate</span></div><div><b>25</b><span>pytest tests</span></div></div>
+          <div class="chips"><span class="chip">LangGraph</span><span class="chip">LangChain</span><span class="chip">Human-in-the-loop</span><span class="chip">Gemini</span><span class="chip">Claude</span><span class="chip">Ollama / vLLM</span><span class="chip">FastAPI</span></div>
+          <div class="links"><a class="btn sm primary" href="https://salimkt.github.io/runway-sentinel/" target="_blank" rel="noopener">Live demo</a><a class="btn sm" href="https://runway-sentinel-api.onrender.com/docs" target="_blank" rel="noopener">API docs</a><a class="btn sm" href="https://github.com/salimkt/runway-sentinel" target="_blank" rel="noopener">GitHub</a></div>
+        </div>
+        <figure><img src="assets/runway-sentinel.jpg" alt="Runway Sentinel dashboard: red risk, covenant breach in week 3, 13-week cash chart with and without the plan, the late-paying customer driving it, and the CEO approval panel" loading="lazy" width="1400" height="875"><figcaption>A late-paying customer drives a week-3 breach; the CEO approves the fix</figcaption></figure>
+      </article>
 
       <article class="proj reveal" id="datarat">
         <div>
@@ -455,7 +468,7 @@ footer{padding:28px 0 48px;color:var(--faint);font-size:14px}
     <div class="wrap">
       <div class="sec-h reveal"><h2>Skills</h2><p>Hands-on and used in production unless noted.</p></div>
       <div class="skills">
-        <div class="sk reveal"><h4>Agentic systems</h4><div class="chips"><span class="chip">Multi-agent orchestration</span><span class="chip">Tool calling</span><span class="chip">ReAct + escalation</span><span class="chip">Model routing</span><span class="chip">MCP</span><span class="chip">CrewAI</span><span class="chip">LangChain</span><span class="chip">SSE streaming</span></div></div>
+        <div class="sk reveal"><h4>Agentic systems</h4><div class="chips"><span class="chip">Multi-agent orchestration</span><span class="chip">Tool calling</span><span class="chip">ReAct + escalation</span><span class="chip">Model routing</span><span class="chip">MCP</span><span class="chip">LangGraph</span><span class="chip">CrewAI</span><span class="chip">LangChain</span><span class="chip">Human-in-the-loop</span><span class="chip">SSE streaming</span></div></div>
         <div class="sk reveal"><h4>LLMs &amp; RAG</h4><div class="chips"><span class="chip">RAG design</span><span class="chip">Hybrid search</span><span class="chip">Re-ranking</span><span class="chip">LlamaIndex</span><span class="chip">Evals &amp; regression gates</span><span class="chip">Prompt engineering</span><span class="chip">Unsloth</span><span class="chip">LoRA / QLoRA</span><span class="chip">Quantization</span></div></div>
         <div class="sk reveal"><h4>Model serving</h4><div class="chips"><span class="chip">vLLM</span><span class="chip">Ollama</span><span class="chip">Transformers</span><span class="chip">PyTorch</span><span class="chip">On-prem / air-gapped</span><span class="chip">Failover tiers</span><span class="chip">Batching &amp; caching</span></div></div>
         <div class="sk reveal"><h4>Speech &amp; vision</h4><div class="chips"><span class="chip">NVIDIA Canary</span><span class="chip">Whisper</span><span class="chip">Diarization</span><span class="chip">SpeechBrain</span><span class="chip">Tacotron2</span><span class="chip">PaddleOCR-VL</span><span class="chip">Qwen-VL</span><span class="chip">LayoutLMv3</span><span class="chip">MediaPipe</span></div></div>
