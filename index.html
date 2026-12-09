@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Muhammed Salim K T · Software Engineer, AI/ML (Speech AI, RAG, System Design) · Kochi, India</title>
-<meta name="description" content="Software engineer (AI/ML) in Kochi, India with 4+ years of production Python: a speech-AI platform on Whisper and vLLM, an on-premise RAG platform over 10M+ embeddings, both built on Celery queue architectures, plus Kubernetes, React and React Native.">
+<title>Muhammed Salim K T · Software Engineer, AI/ML (Speech AI, RAG, System Design) · Ajman, UAE</title>
+<meta name="description" content="Software engineer (AI/ML) based in Ajman, UAE, with 4+ years of production Python: a speech-AI platform on Whisper and vLLM, an on-premise RAG platform over 10M+ embeddings, both built on Celery queue architectures, plus Kubernetes, React and React Native.">
 <meta name="keywords" content="Software Engineer, AI Engineer, Machine Learning Engineer, LLM Engineer, Generative AI, RAG, AI Agents, Python Developer, FastAPI, Django, Celery, vLLM, Whisper, Speech AI, Kubernetes, MLOps, React, React Native, Full Stack Developer, Kochi, Kerala, India">
 <meta name="author" content="Muhammed Salim K T">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#151514" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="Muhammed Salim K T · Software Engineer, AI/ML">
-<meta property="og:description" content="Production speech AI (Whisper on vLLM) and RAG over 10M+ embeddings, designed around asynchronous queues and shipped on-prem. Kochi, India.">
+<meta property="og:description" content="Production speech AI (Whisper on vLLM) and RAG over 10M+ embeddings, designed around asynchronous queues and shipped on-prem. Ajman, UAE.">
 <meta property="og:site_name" content="Muhammed Salim K T">
 <meta name="twitter:title" content="Muhammed Salim K T · Software Engineer, AI/ML">
-<meta name="twitter:description" content="Production speech AI and RAG at scale, designed around asynchronous queues. Kochi, India.">
+<meta name="twitter:description" content="Production speech AI and RAG at scale, designed around asynchronous queues. Ajman, UAE.">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://muhammed-salim.onrender.com/">
 <meta property="og:image" content="https://muhammed-salim.onrender.com/assets/salim.jpg">
@@ -121,7 +121,7 @@ figure img{cursor:zoom-in}
 <div class="intro">
   <div>
     <h1>I design production AI systems: speech AI and retrieval (RAG) that run inside other companies’ infrastructure.</h1>
-    <p>I’m a software engineer in Kochi, India. Since 2022 I’ve built AI products at an enterprise software company there, mostly software that has to run on-premise and air-gapped, behind a customer’s security review. That shaped how I work: slow work goes onto queues so user-facing APIs stay fast, failover everywhere, small models first, and an eval that gates every release.</p>
+    <p>I’m a software engineer based in Ajman, UAE. Since 2022 I’ve built AI products at an enterprise software company in Kochi, India, mostly software that has to run on-premise and air-gapped, behind a customer’s security review. That shaped how I work: slow work goes onto queues so user-facing APIs stay fast, failover everywhere, small models first, and an eval that gates every release.</p>
     <p class="links"><a href="mailto:mohdsalimkt@gmail.com">mohdsalimkt@gmail.com</a><a href="https://github.com/salimkt">GitHub</a><a href="https://www.linkedin.com/in/muhammed-salim-k-t-498125165">LinkedIn</a><span class="meta">CV on request</span></p>
   </div>
   <img src="assets/salim.jpg" alt="Muhammed Salim K T" width="490" height="612">
@@ -134,7 +134,7 @@ figure img{cursor:zoom-in}
     <h3>A production speech-AI platform for a telephony provider</h3>
     <p class="meta">Production · voicemail and call recordings for a US hosted-telephony provider · Whisper and NVIDIA Canary on vLLM</p>
     <p>I designed it around queues. Transcription is slow and bursty, so the API accepts a job fast and the work happens asynchronously. Jobs enter Redis priority queues (levels 0–99), so voicemail, where accuracy and speed matter most to the client, goes to the front, and the queues can be re-prioritised live. Celery workers run on stateless, high-availability nodes: state lives in Redis, so any node can die or be added, and scaling out is just adding workers. Transcription and call analytics (LLM summaries and keywords from Gemma) run on separate Celery queues, so a slow summary never blocks a transcript. Jobs are idempotent through hash-based duplicate suppression, so retries and duplicate uploads don’t create double work.</p>
-    <p>Two flows with different priorities. Voicemail is accuracy-first: NVIDIA Canary, falling back to Whisper when the transcript comes back degenerate, then to a shared vLLM tier. Call recordings are throughput-first: Whisper on vLLM behind a load balancer. Recordings run up to ten hours in 45-minute chunks with timestamps kept absolute, and speakers are separated with Silero VAD (stereo) or ECAPA embeddings and clustering (mono). A GPU-error watchdog runs alongside the workers.</p>
+    <p>Two flows with different priorities. Voicemail is accuracy-first: NVIDIA Canary, falling back to Whisper when the transcript comes back degenerate, then to a shared vLLM tier. Call recordings are throughput-first: Whisper on vLLM behind a load balancer. Recordings run up to ten hours in 45-minute chunks with timestamps kept absolute, and speakers are separated with Silero VAD (stereo) or ECAPA embeddings and clustering (mono). A GPU-error watchdog.</p>
     <p class="aside">The lesson I carry everywhere: a 200 OK isn’t success. Check the model’s output, not the status code, and fail over on that.</p>
     <figure class="wide"><img src="assets/speech-architecture.png" alt="Speech service architecture: voicemail flow with Canary to Whisper to vLLM failover; call-recording flow with API, Redis priority queue, Celery workers and Whisper on vLLM; separate analytics queue with Gemma" loading="lazy"><figcaption>The two flows, their queues and their failover paths.</figcaption></figure>
   </article>
@@ -223,14 +223,14 @@ figure img{cursor:zoom-in}
     <dt>Certifications</dt>
     <dd class="meta">Architecting with Google Compute Engine (Google Cloud) · Fundamentals of Deep Learning (NVIDIA) · Robotic Process Automation (UiPath)</dd>
     <dt>Languages</dt>
-    <dd class="meta">English, Malayalam (native), Hindi, Urdu; Arabic reading and comprehension</dd>
+    <dd class="meta">English, Arabic and Urdu (fluent), Malayalam (native), Hindi</dd>
   </dl>
   <p style="margin-top:24px">Day to day I work in Python (FastAPI, Celery, PyTorch), vLLM and Ollama, PostgreSQL, Redis and Cassandra, Kubernetes, and TypeScript with React and React Native when a product needs a front end.</p>
 </section>
 </main>
 
 <footer>
-  Muhammed Salim K T · Kochi, India · <a href="mailto:mohdsalimkt@gmail.com">mohdsalimkt@gmail.com</a>
+  Muhammed Salim K T · Ajman, UAE · <a href="mailto:mohdsalimkt@gmail.com">mohdsalimkt@gmail.com</a>
 </footer>
 </div>
 
