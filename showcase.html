@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Engineering Showcase · AI Workflow Platform · Muhammed Salim K T</title>
-<meta name="description" content="Engineering showcase: what Muhammed Salim K T built across the back end, front end, AI agents, retrieval (RAG), speech AI and operations of a multi-tenant AI workflow platform, an n8n-style visual studio for AI agents. Every claim is tied to his commits.">
+<meta name="description" content="Engineering showcase: what Muhammed Salim K T built across the back end, front end, AI agents, retrieval (RAG), speech AI and operations of a multi-tenant AI workflow platform, an n8n-style visual studio for AI agents. Every claim comes from his own work on the system.">
 <meta name="keywords" content="AI workflow platform, multi-tenant, AI agents, agent runtime, workflow engine, Redis, admission control, RAG, speech AI, Whisper, vLLM, FastAPI, React 19, Kubernetes, system design, Muhammed Salim K T">
 <meta name="author" content="Muhammed Salim K T">
 <meta name="robots" content="index, follow">
@@ -156,28 +156,27 @@ footer a{color:var(--soft)}
 <div class="hero">
   <p class="kicker">Engineering showcase</p>
   <h1>A multi-tenant AI workflow platform: what I built, and how it works</h1>
-  <p class="lede">An n8n-style visual studio where companies build, run and get billed for AI agent workflows. I’m the largest contributor to its core, and I lead its speech-AI service and co-develop its retrieval (RAG) service. My work spans the back end, front end, AI agents, retrieval, speech and operations. Every claim on this page is tied to my commits.</p>
+  <p class="lede">An n8n-style visual studio where companies build, run and get billed for AI agent workflows. I’m the largest contributor to its core, and I lead its speech-AI service and co-develop its retrieval (RAG) service. My work spans the back end, front end, AI agents, retrieval, speech and operations. Every claim here comes from my own work on the system.</p>
   <p class="stack">Python · FastAPI · Redis · Cassandra · Kafka · Celery · React 19 · TypeScript · Kubernetes · vLLM</p>
   <p class="cta"><a href="https://muhammed-salim.onrender.com/assets/AI-Workflow-Platform-Showcase.pdf">Download as PDF</a><a class="web" href="https://muhammed-salim.onrender.com/">Back to the portfolio</a><a href="mailto:mohdsalimkt@gmail.com">mohdsalimkt@gmail.com</a></p>
 </div>
 
 <section id="footprint">
   <p class="label">My footprint</p>
-  <h2>Top contributor to the platform’s core</h2>
+  <h2>The parts of the system I built</h2>
   <div class="wrap">
   <table>
-    <thead><tr><th>Component</th><th>Commits (mine / total)</th><th>My role</th></tr></thead>
+    <thead><tr><th>Component</th><th>What I built</th></tr></thead>
     <tbody>
-      <tr><td><b>Workflow engine and API</b></td><td class="n">962 / 1,948</td><td>Largest contributor: engine, queueing, metering, events</td></tr>
-      <tr><td><b>Speech-AI service</b></td><td class="n">377 / 386</td><td>Lead developer: async queue architecture, speech-to-text pipeline</td></tr>
-      <tr><td><b>Agent runtime</b></td><td class="n">166 / 469</td><td>Largest contributor: tool calling, latency, agent tools</td></tr>
-      <tr><td><b>Retrieval (RAG) service</b></td><td class="n">135 / 258</td><td>Core developer: ingest queue, auth, quality, evaluation</td></tr>
-      <tr><td><b>React front end</b></td><td class="n">144 / 661</td><td>Session layer, streaming UX, knowledge base, analytics</td></tr>
-      <tr><td><b>Kubernetes as code</b></td><td class="n">219 / 1,834</td><td>Rollouts, Keycloak migration, production RAG rollout</td></tr>
+      <tr><td><b>Workflow engine and API</b><br><span class="note">largest contributor</span></td><td>Graph execution engine (topological order, parallel branches, live NDJSON streaming); fair multi-tenant admission control (FIFO queue in one atomic Redis Lua script, leases, fail-open); AI credit metering; human-in-the-loop pause and resume; flow versioning on Cassandra; tenant-scoped event bus (SSE); encrypted deployed-flow payloads; JWT auth layer; the architect agent that builds workflows and the leader agent for multi-agent teams</td></tr>
+      <tr><td><b>Speech-AI service</b><br><span class="note">lead developer</span></td><td>Async queue architecture on Celery and Redis; speech-to-text pipeline (Whisper on vLLM with Canary fallback, long audio, speaker diarization); call analytics</td></tr>
+      <tr><td><b>Agent runtime</b><br><span class="note">maintainer</span></td><td>Tool calling, including tool calls models write as text; parallel tool calls; latency work (shared keep-alive pool) and timing reports; agent tools: knowledge-base search, web search with a circuit breaker, safe SQL and file tools</td></tr>
+      <tr><td><b>Retrieval (RAG) service</b><br><span class="note">core developer</span></td><td>Durable Celery ingest queue; Keycloak/JWT multi-tenant auth; answer quality (citations, spreadsheet answers, neighbouring context); Ragas evaluation</td></tr>
+      <tr><td><b>React front end</b></td><td>Session and token-refresh layer; streaming run UX; React Flow canvas rules; authenticated file handling; knowledge-base screens; agentic-RAG analytics</td></tr>
+      <tr><td><b>Operations</b></td><td>GitOps rollouts; Keycloak 24 migration as Kubernetes Jobs; production RAG rollout; hardened Cython builds</td></tr>
     </tbody>
   </table>
   </div>
-  <p class="note">Source: <code>git log --author</code> per repository, all branches.</p>
 </section>
 
 <section id="system">
@@ -380,7 +379,6 @@ footer a{color:var(--soft)}
       <li>Call analytics: summaries, keywords, sentiment; call content kept out of logs.</li>
     </ul></div>
   </div>
-  <p class="note">377 of 386 commits are mine.</p>
 </section>
 
 <!-- ============================================================ PART 2 -->
@@ -406,7 +404,6 @@ footer a{color:var(--soft)}
     </tbody>
   </table>
   </div>
-  <p class="note">144 of 661 front-end commits are mine.</p>
 </section>
 
 <section>
@@ -491,7 +488,7 @@ footer a{color:var(--soft)}
 
 <section id="results">
   <p class="label">Measured results</p>
-  <h2>Numbers from my commits</h2>
+  <h2>Numbers from my work</h2>
   <div class="wrap">
   <table>
     <thead><tr><th>Result</th><th>What changed</th><th>How</th></tr></thead>
