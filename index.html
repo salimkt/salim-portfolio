@@ -139,10 +139,10 @@ figure img{cursor:zoom-in}
   </article>
 
   <article class="entry">
-    <h3>An agent engine that let a 12B model do a 32B model’s job</h3>
+    <h3>An advanced custom agentic system: a 12B model delivering 32B-class results</h3>
     <p class="meta">Production · on-premise enterprise AI platform</p>
-    <p>I wrote the platform’s agent engine, which replaced its CrewAI orchestration and now serves all of its agent traffic; I’m the largest contributor to its ~49k lines. It runs ReAct with tiered escalation and routes each step across FAST, SMALL, LARGE and THINKING tiers on vLLM, Ollama or any OpenAI-compatible server, over a registry of 73 toolsets (GitLab, SharePoint, AWS, Azure, BigQuery, Jira, Snowflake, Kafka and more). The result: deployments moved from a GPU cluster to a single node. I kept the existing SSE event contract exactly, so the UI switched over with one config change.</p>
-    <figure><img src="assets/agent-engine-architecture.png" alt="Agent engine layers: clients, admission and routing, orchestrator, tools, model router, quality" loading="lazy"><figcaption>Layers of the engine, from admission control down to the model router.</figcaption></figure>
+    <p>I architected the platform’s advanced custom agentic system, which replaced its CrewAI orchestration and now serves all of its agent traffic. Tool calls are schema-validated and retried on any violation. An intelligent model router sends each step to a FAST, SMALL, LARGE or THINKING tier on vLLM, Ollama or any OpenAI-compatible server, escalating only on evidence, across 73 integrated toolsets behind one registry (GitLab, SharePoint, AWS, Azure, BigQuery, Jira, Snowflake, Kafka and more), with Redis admission control in front. The result: a compact 12B model delivers 32B-class results, so each deployment moved from a GPU cluster to a single node. I kept the existing SSE event contract exactly, so the UI switched over with one config change.</p>
+    <figure><img src="assets/agentic-system-architecture.png" alt="Agentic system layers: clients, admission and routing, orchestrator, tools, model router, quality" loading="lazy"><figcaption>Layers of the agentic system, from admission control down to the model router.</figcaption></figure>
   </article>
 
   <article class="entry">
@@ -190,7 +190,7 @@ figure img{cursor:zoom-in}
   <article class="entry" id="sma">
     <h3><a href="https://github.com/salimkt/small-model-agents">small-model-agents</a></h3>
     <p class="meta">Open source · Python, no dependencies</p>
-    <p>The idea behind my production engine, written down: give the model less to decide. Every call is a narrow, schema-checked decision; violations are quoted back and retried; requests escalate to bigger models only on evidence. It ships an MCP server and an eval harness whose CI gate fails the build on any regression, with a test proving the gate can fail.</p>
+    <p>The idea behind my production agentic system, written down: give the model less to decide. Every call is a narrow, schema-checked decision; violations are quoted back and retried; requests escalate to bigger models only on evidence. It ships an MCP server and an eval harness whose CI gate fails the build on any regression, with a test proving the gate can fail.</p>
     <table aria-label="Committed eval baseline">
       <tr><td>Pass rate, 12 mechanically graded tasks</td><td class="n">1.00</td></tr>
       <tr><td>Escalation rate</td><td class="n">0.037</td></tr>
