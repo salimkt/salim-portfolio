@@ -1,8 +1,9 @@
 # Muhammed Salim K T: portfolio
 
-Static personal site: production speech AI, an advanced custom agentic system, retrieval at 10M+ embeddings, independent projects.
+Static personal site: a multi-tenant AI workflow platform (flagship), production speech AI, retrieval at 10M+ embeddings, independent projects.
 
-- `index.html`: the whole site (no build step)
+- `index.html`: the site (no build step)
+- `showcase.html`: anonymised engineering showcase of the AI workflow platform; `assets/AI-Workflow-Platform-Showcase.pdf` is the same page printed with headless Chrome
 - `assets/`: diagrams and screenshots (the CV is shared on request, not published)
 - `render.yaml`: Render static-site blueprint
 
