@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Muhammed Salim K T · Software Engineer, AI/ML (Python, LLM, RAG) · Kochi, India</title>
-<meta name="description" content="Software engineer (AI/ML) in Kochi, India with 4+ years of production Python: LLM and RAG systems, AI agents, speech AI on Whisper and vLLM, Kubernetes, plus React and React Native.">
+<title>Muhammed Salim K T · Software Engineer, AI/ML (Speech AI, RAG, System Design) · Kochi, India</title>
+<meta name="description" content="Software engineer (AI/ML) in Kochi, India with 4+ years of production Python: a speech-AI platform on Whisper and vLLM, an on-premise RAG platform over 10M+ embeddings, both built on Celery queue architectures, plus Kubernetes, React and React Native.">
 <meta name="keywords" content="Software Engineer, AI Engineer, Machine Learning Engineer, LLM Engineer, Generative AI, RAG, AI Agents, Python Developer, FastAPI, Django, Celery, vLLM, Whisper, Speech AI, Kubernetes, MLOps, React, React Native, Full Stack Developer, Kochi, Kerala, India">
 <meta name="author" content="Muhammed Salim K T">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#151514" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="Muhammed Salim K T · Software Engineer, AI/ML">
-<meta property="og:description" content="Production LLM systems, AI agents, RAG over 10M+ embeddings and speech AI, built in Python and shipped on-prem. Kochi, India.">
+<meta property="og:description" content="Production speech AI (Whisper on vLLM) and RAG over 10M+ embeddings, designed around asynchronous queues and shipped on-prem. Kochi, India.">
 <meta property="og:site_name" content="Muhammed Salim K T">
 <meta name="twitter:title" content="Muhammed Salim K T · Software Engineer, AI/ML">
-<meta name="twitter:description" content="Production LLM systems, AI agents, RAG and speech AI in Python. Kochi, India.">
+<meta name="twitter:description" content="Production speech AI and RAG at scale, designed around asynchronous queues. Kochi, India.">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://muhammed-salim.onrender.com/">
 <meta property="og:image" content="https://muhammed-salim.onrender.com/assets/salim.jpg">
@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Muhammed Salim K T","jobTitle":"Software Engineer","description":"Software engineer (AI/ML) with 4+ years of production Python: LLM and RAG systems, AI agents, speech AI, Kubernetes, React and React Native.","url":"https://muhammed-salim.onrender.com/","email":"mailto:mohdsalimkt@gmail.com","image":"https://muhammed-salim.onrender.com/assets/salim.jpg","alumniOf":{"@type":"CollegeOrUniversity","name":"KMEA Engineering College"},"address":{"@type":"PostalAddress","addressLocality":"Kochi","addressRegion":"Kerala","addressCountry":"IN"},"sameAs":["https://github.com/salimkt","https://www.linkedin.com/in/muhammed-salim-k-t-498125165"],"knowsAbout":["Python","FastAPI","Django","Large language models","Generative AI","Retrieval-augmented generation","AI agents","Multi-agent systems","LangGraph","LangChain","Speech recognition","Whisper","vLLM","Redis","Celery","PostgreSQL","Kubernetes","Docker","MLOps","React","React Native","TypeScript","Node.js"],"knowsLanguage":["English","Malayalam","Hindi","Urdu","Arabic"]}
+{"@context":"https://schema.org","@type":"Person","name":"Muhammed Salim K T","jobTitle":"Software Engineer","description":"Software engineer (AI/ML) with 4+ years of production Python: speech AI, RAG at scale, system design with Celery queues, Kubernetes, React and React Native.","url":"https://muhammed-salim.onrender.com/","email":"mailto:mohdsalimkt@gmail.com","image":"https://muhammed-salim.onrender.com/assets/salim.jpg","alumniOf":{"@type":"CollegeOrUniversity","name":"KMEA Engineering College"},"address":{"@type":"PostalAddress","addressLocality":"Kochi","addressRegion":"Kerala","addressCountry":"IN"},"sameAs":["https://github.com/salimkt","https://www.linkedin.com/in/muhammed-salim-k-t-498125165"],"knowsAbout":["Python","FastAPI","Django","Large language models","Generative AI","Retrieval-augmented generation","AI agents","Multi-agent systems","LangGraph","LangChain","Speech recognition","Whisper","vLLM","Redis","Celery","PostgreSQL","Kubernetes","Docker","MLOps","React","React Native","TypeScript","Node.js"],"knowsLanguage":["English","Malayalam","Hindi","Urdu","Arabic"]}
 </script>
 <style>
 /* One reading column, one serif, greys and a single ink accent. */
@@ -120,8 +120,8 @@ figure img{cursor:zoom-in}
 <main>
 <div class="intro">
   <div>
-    <h1>I build production AI systems: speech, agents and retrieval that run inside other companies’ infrastructure.</h1>
-    <p>I’m a software engineer in Kochi, India. Since 2022 I’ve built AI products at an enterprise software company there, mostly software that has to run on-premise and air-gapped, behind a customer’s security review. That shaped how I work: small models first, strict schemas, failover everywhere, and an eval that gates every release.</p>
+    <h1>I design production AI systems: speech AI and retrieval (RAG) that run inside other companies’ infrastructure.</h1>
+    <p>I’m a software engineer in Kochi, India. Since 2022 I’ve built AI products at an enterprise software company there, mostly software that has to run on-premise and air-gapped, behind a customer’s security review. That shaped how I work: slow work goes onto queues so user-facing APIs stay fast, failover everywhere, small models first, and an eval that gates every release.</p>
     <p class="links"><a href="mailto:mohdsalimkt@gmail.com">mohdsalimkt@gmail.com</a><a href="https://github.com/salimkt">GitHub</a><a href="https://www.linkedin.com/in/muhammed-salim-k-t-498125165">LinkedIn</a><span class="meta">CV on request</span></p>
   </div>
   <img src="assets/salim.jpg" alt="Muhammed Salim K T" width="490" height="612">
@@ -131,24 +131,25 @@ figure img{cursor:zoom-in}
   <h2>Work</h2>
 
   <article class="entry" id="speech">
-    <h3>Speech AI for a telephony provider</h3>
-    <p class="meta">Production · voicemail and call recordings for a US hosted-telephony provider</p>
-    <p>Two flows with different priorities. Voicemail is accuracy-first: NVIDIA Canary, falling back to Whisper when the transcript comes back degenerate, then to a shared vLLM tier. Call recordings are throughput-first: Whisper on vLLM behind a load balancer, Redis priority queues that can be re-prioritised live, and Celery workers on stateless nodes. Recordings run up to ten hours in 45-minute chunks with timestamps kept absolute, and speakers are separated with Silero VAD (stereo) or ECAPA embeddings and clustering (mono). Summaries and keywords from Gemma run on their own queue so they never hold up a transcript.</p>
+    <h3>A production speech-AI platform for a telephony provider</h3>
+    <p class="meta">Production · voicemail and call recordings for a US hosted-telephony provider · Whisper and NVIDIA Canary on vLLM</p>
+    <p>I designed it around queues. Transcription is slow and bursty, so the API accepts a job fast and the work happens asynchronously. Jobs enter Redis priority queues (levels 0–99), so voicemail, where accuracy and speed matter most to the client, goes to the front, and the queues can be re-prioritised live. Celery workers run on stateless, high-availability nodes: state lives in Redis, so any node can die or be added, and scaling out is just adding workers. Transcription and call analytics (LLM summaries and keywords from Gemma) run on separate Celery queues, so a slow summary never blocks a transcript. Jobs are idempotent through hash-based duplicate suppression, so retries and duplicate uploads don’t create double work.</p>
+    <p>Two flows with different priorities. Voicemail is accuracy-first: NVIDIA Canary, falling back to Whisper when the transcript comes back degenerate, then to a shared vLLM tier. Call recordings are throughput-first: Whisper on vLLM behind a load balancer. Recordings run up to ten hours in 45-minute chunks with timestamps kept absolute, and speakers are separated with Silero VAD (stereo) or ECAPA embeddings and clustering (mono). A GPU-error watchdog runs alongside the workers.</p>
     <p class="aside">The lesson I carry everywhere: a 200 OK isn’t success. Check the model’s output, not the status code, and fail over on that.</p>
-    <figure class="wide"><img src="assets/speech-architecture.png" alt="Speech service architecture: voicemail flow with Canary to Whisper to vLLM failover; call-recording flow with API, Redis priority queue, Celery workers and Whisper on vLLM; separate analytics queue with Gemma" loading="lazy"><figcaption>The two flows and their failover paths.</figcaption></figure>
+    <figure class="wide"><img src="assets/speech-architecture.png" alt="Speech service architecture: voicemail flow with Canary to Whisper to vLLM failover; call-recording flow with API, Redis priority queue, Celery workers and Whisper on vLLM; separate analytics queue with Gemma" loading="lazy"><figcaption>The two flows, their queues and their failover paths.</figcaption></figure>
+  </article>
+
+  <article class="entry" id="rag">
+    <h3>An on-premise enterprise RAG platform over ten million embeddings</h3>
+    <p class="meta">Production · on-premise enterprise AI chat · no customer data leaves the client’s infrastructure</p>
+    <p>I built the retrieval-augmented generation platform behind the chat product. It serves 10,000+ queries a day over 10M+ embeddings, at about 1.8 seconds per answer and 99.7% uptime. Ingestion runs asynchronously on Celery queues: layout-aware parsing of scanned documents and tables with Docling and RapidOCR, then structure-aware chunking and embedding, all in the background so chat stays fast while new documents arrive. Answers come from hybrid keyword-plus-semantic search with re-ranking, which improved answer accuracy by 45% over the bare model and cut retrieval time by 70%. Quantization, batching and caching keep inference fast, and a response-quality evaluation gates every release.</p>
+    <p class="aside">The same design runs through both platforms: heavy, slow work (ingestion, transcription, analytics) goes onto Celery queues processed by scalable workers, so user-facing APIs stay fast and failures can be retried safely.</p>
   </article>
 
   <article class="entry">
-    <h3>An advanced custom agentic system: a 12B model delivering 32B-class results</h3>
-    <p class="meta">Production · on-premise enterprise AI platform</p>
-    <p>I architected the platform’s advanced custom agentic system, which replaced its CrewAI orchestration and now serves all of its agent traffic. Tool calls are schema-validated and retried on any violation. An intelligent model router sends each step to a FAST, SMALL, LARGE or THINKING tier on vLLM, Ollama or any OpenAI-compatible server, escalating only on evidence, across 73 integrated toolsets behind one registry (GitLab, SharePoint, AWS, Azure, BigQuery, Jira, Snowflake, Kafka and more), with Redis admission control in front. The result: a compact 12B model delivers 32B-class results, so each deployment moved from a GPU cluster to a single node. I kept the existing SSE event contract exactly, so the UI switched over with one config change.</p>
-    <figure><img src="assets/agentic-system-architecture.png" alt="Agentic system layers: clients, admission and routing, orchestrator, tools, model router, quality" loading="lazy"><figcaption>Layers of the agentic system, from admission control down to the model router.</figcaption></figure>
-  </article>
-
-  <article class="entry">
-    <h3>Retrieval over ten million embeddings</h3>
-    <p class="meta">Production · on-premise enterprise chat</p>
-    <p>I designed the retrieval pipeline end to end: layout-aware ingestion with Docling and RapidOCR, structure-aware chunking, Sentence-Transformers embeddings in Cassandra, and hybrid keyword-plus-semantic search with re-ranking. It serves 10,000+ queries a day at about 1.8 seconds, improves answer accuracy by 45% over the bare model, and an evaluation suite gates each release.</p>
+    <h3>Agent orchestration</h3>
+    <p class="meta">Production · same enterprise AI platform</p>
+    <p>I also built the platform’s agent orchestration layer: schema-validated tool calling, model routing and 73 tools behind one registry. It lets a smaller 12B model handle work that used to need a 32B model, so each deployment runs on one GPU node.</p>
   </article>
 
   <article class="entry">
@@ -190,7 +191,7 @@ figure img{cursor:zoom-in}
   <article class="entry" id="sma">
     <h3><a href="https://github.com/salimkt/small-model-agents">small-model-agents</a></h3>
     <p class="meta">Open source · Python, no dependencies</p>
-    <p>The idea behind my production agentic system, written down: give the model less to decide. Every call is a narrow, schema-checked decision; violations are quoted back and retried; requests escalate to bigger models only on evidence. It ships an MCP server and an eval harness whose CI gate fails the build on any regression, with a test proving the gate can fail.</p>
+    <p>The idea behind my production agent orchestration, written down: give the model less to decide. Every call is a narrow, schema-checked decision; violations are quoted back and retried; requests escalate to bigger models only on evidence. It ships an MCP server and an eval harness whose CI gate fails the build on any regression, with a test proving the gate can fail.</p>
     <table aria-label="Committed eval baseline">
       <tr><td>Pass rate, 12 mechanically graded tasks</td><td class="n">1.00</td></tr>
       <tr><td>Escalation rate</td><td class="n">0.037</td></tr>
