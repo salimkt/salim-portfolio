@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Engineering Showcase · AI Workflow Platform · Muhammed Salim K T</title>
-<meta name="description" content="Engineering showcase: what Muhammed Salim K T built across the back end, front end, AI agents, retrieval (RAG), speech AI and operations of a multi-tenant AI workflow platform, an n8n-style visual studio for AI agents. Every claim comes from his own work on the system.">
+<meta name="description" content="Engineering showcase: what Muhammed Salim K T built across the back end, front end, AI agents, retrieval (RAG), speech AI and operations of a multi-tenant AI workflow platform, an n8n-style visual studio for AI agents. Everything listed is his own work on the system.">
 <meta name="keywords" content="AI workflow platform, multi-tenant, AI agents, agent runtime, workflow engine, Redis, admission control, RAG, speech AI, Whisper, vLLM, FastAPI, React 19, Kubernetes, system design, Muhammed Salim K T">
 <meta name="author" content="Muhammed Salim K T">
 <meta name="robots" content="index, follow">
@@ -14,7 +14,9 @@
 <meta property="og:description" content="Workflow engine, fair multi-tenant scheduling, credit metering, agents that build workflows, retrieval, speech AI and a React 19 studio. Muhammed Salim K T.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://muhammed-salim.onrender.com/showcase.html">
-<meta property="og:image" content="https://muhammed-salim.onrender.com/assets/salim.jpg">
+<meta property="og:image" content="https://muhammed-salim.onrender.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <link rel="canonical" href="https://muhammed-salim.onrender.com/showcase.html">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='8' fill='%231c1b19'/><text x='50%' y='60%' text-anchor='middle' font-family='Georgia,serif' font-size='34' fill='%23fbfaf7'>S</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -158,9 +160,9 @@ footer a{color:var(--soft)}
 <div class="hero">
   <p class="kicker">Engineering showcase</p>
   <h1>A multi-tenant AI workflow platform: what I built, and how it works</h1>
-  <p class="lede">An n8n-style visual studio where companies build, run and get billed for AI agent workflows. I’m the largest contributor to its core, and I lead its speech-AI service and co-develop its retrieval (RAG) service. My work spans the back end, front end, AI agents, retrieval, speech and operations. Every claim here comes from my own work on the system.</p>
+  <p class="lede">An n8n-style visual studio where companies build, run and get billed for AI agent workflows. I’m the largest contributor to its core, and I lead its speech-AI service and co-develop its retrieval (RAG) service. My work spans the back end, front end, AI agents, retrieval, speech and operations. Everything listed here is my own work on the system.</p>
   <p class="stack">Python · FastAPI · Redis · Cassandra · Kafka · Celery · React 19 · TypeScript · Kubernetes · vLLM</p>
-  <p class="cta"><a href="https://muhammed-salim.onrender.com/assets/AI-Workflow-Platform-Showcase.pdf">Download as PDF</a><a class="web" href="https://muhammed-salim.onrender.com/">Back to the portfolio</a><a href="mailto:mohdsalimkt@gmail.com">mohdsalimkt@gmail.com</a></p>
+  <p class="cta"><a href="https://muhammed-salim.onrender.com/assets/AI-Workflow-Platform-Showcase.pdf">Download as PDF</a><a class="web" href="https://muhammed-salim.onrender.com/#work">Back to the portfolio</a><a href="mailto:mohdsalimkt@gmail.com">mohdsalimkt@gmail.com</a></p>
 </div>
 
 <section id="footprint">
@@ -172,7 +174,7 @@ footer a{color:var(--soft)}
     <tbody>
       <tr><td><b>Workflow engine and API</b><br><span class="note">largest contributor</span></td><td>Graph execution engine (topological order, parallel branches, live NDJSON streaming); fair multi-tenant admission control (FIFO queue in one atomic Redis Lua script, leases, fail-open); AI credit metering; human-in-the-loop pause and resume; flow versioning on Cassandra; tenant-scoped event bus (SSE); encrypted deployed-flow payloads; JWT auth layer; the architect agent that builds workflows and the leader agent for multi-agent teams</td></tr>
       <tr><td><b>Speech-AI service</b><br><span class="note">lead developer</span></td><td>Async queue architecture on Celery and Redis; speech-to-text pipeline (Whisper on vLLM with Canary fallback, long audio, speaker diarization); call analytics</td></tr>
-      <tr><td><b>Agent runtime</b><br><span class="note">maintainer</span></td><td>Tool calling, including tool calls models write as text; parallel tool calls; latency work (shared keep-alive pool) and timing reports; agent tools: knowledge-base search, web search with a circuit breaker, safe SQL and file tools</td></tr>
+      <tr><td><b>Agent runtime</b><br><span class="note">largest contributor and maintainer</span></td><td>Tool calling, including tool calls models write as text; parallel tool calls; latency work (shared keep-alive pool) and timing reports; agent tools: knowledge-base search, web search with a circuit breaker, safe SQL and file tools</td></tr>
       <tr><td><b>Retrieval (RAG) service</b><br><span class="note">core developer</span></td><td>Durable Celery ingest queue; Keycloak/JWT multi-tenant auth; answer quality (citations, spreadsheet answers, neighbouring context); Ragas evaluation</td></tr>
       <tr><td><b>React front end</b></td><td>Session and token-refresh layer; streaming run UX; React Flow canvas rules; authenticated file handling; knowledge-base screens; agentic-RAG analytics</td></tr>
       <tr><td><b>Operations</b></td><td>GitOps rollouts; Keycloak 24 migration as Kubernetes Jobs; production RAG rollout; hardened Cython builds</td></tr>
@@ -432,7 +434,7 @@ footer a{color:var(--soft)}
     <div class="card"><h4>Canvas rules (React Flow)</h4><ul>
       <li>One shared connection classifier for drag, validation, reconnect and proximity connect; previews are never saved or undone.</li>
       <li>Drag preview portaled to the body; position-only changes saved silently.</li>
-      <li>Fixed loop conditions never saving (payload-key mismatch), edge deletion that did nothing, and orphaned switch-case edges.</li>
+      <li>Fixed loop conditions that never saved (a payload-key mismatch), edge deletion that did nothing, and switch-case edges left orphaned.</li>
     </ul></div>
   </div>
 </section>
