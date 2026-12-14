@@ -8,8 +8,8 @@
 <meta name="keywords" content="AI workflow platform, multi-tenant, AI agents, agent runtime, workflow engine, Redis, admission control, RAG, speech AI, Whisper, vLLM, FastAPI, React 19, Kubernetes, system design, Muhammed Salim K T">
 <meta name="author" content="Muhammed Salim K T">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#151514" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f7fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#090d15" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="Engineering showcase: a multi-tenant AI workflow platform">
 <meta property="og:description" content="Workflow engine, fair multi-tenant scheduling, credit metering, agents that build workflows, retrieval, speech AI and a React 19 studio. Muhammed Salim K T.">
 <meta property="og:type" content="article">
@@ -19,20 +19,22 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='8' fill='%231c1b19'/><text x='50%' y='60%' text-anchor='middle' font-family='Georgia,serif' font-size='34' fill='%23fbfaf7'>S</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}})();</script>
 <style>
-/* Same type and palette as the portfolio: one serif, greys and a single ink accent. */
+/* Same type and palette as the portfolio: Inter, deep navy and a teal-to-indigo accent. */
 :root{
-  --paper:#fbfaf7; --ink:#1c1b19; --body:#3a3833; --soft:#6d6a63; --rule:#e6e2da; --tint:#f3f0ea;
-  --accent:#9c3b1b; --mine:#f6e7df; --mine-line:#d9a58c;
-  --serif:"Source Serif 4",Georgia,"Iowan Old Style",serif;
-  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;
-  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
-  color-scheme:light dark;
+  --paper:#090d15; --ink:#eef3fb; --body:#a8b3c7; --soft:#78859b; --rule:#1c2738; --tint:#101826;
+  --accent:#2dd4bf; --mine:#0f2a2c; --mine-line:#1f7f77;
+  --serif:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;
+  --sans:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  color-scheme:dark;
 }
-@media (prefers-color-scheme:dark){
-  :root{--paper:#151514; --ink:#ecebe6; --body:#cfccc4; --soft:#97938a; --rule:#2c2b28; --tint:#1d1c1a; --accent:#e08a63; --mine:#2e211b; --mine-line:#7a4a34}
+@media (prefers-color-scheme:light){
+  :root:not([data-theme=dark]){--paper:#f6f7fb; --ink:#0c1322; --body:#3f4a5e; --soft:#667189; --rule:#e2e7f0; --tint:#eef1f7; --accent:#0d9488; --mine:#e3f5f2; --mine-line:#7cc9c0; color-scheme:light}
 }
+:root[data-theme=light]{--paper:#f6f7fb; --ink:#0c1322; --body:#3f4a5e; --soft:#667189; --rule:#e2e7f0; --tint:#eef1f7; --accent:#0d9488; --mine:#e3f5f2; --mine-line:#7cc9c0; color-scheme:light}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--body);font:400 17px/1.6 var(--serif);font-optical-sizing:auto;text-rendering:optimizeLegibility}
