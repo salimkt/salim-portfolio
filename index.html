@@ -252,6 +252,7 @@ footer a:hover{color:var(--ink)}
 /* immersive slider view: a fixed frame around full-screen work, drawn in WebGL */
 .stage{position:fixed;inset:0;z-index:40;display:none;background:#05070b;color:#8ff3d6;font-family:var(--mono);overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
 .slider .stage{display:block}
+.stage:focus{outline:none}
 .slider body{overflow:hidden}
 .slider main,.slider .bar,.slider .foot,.slider .spot{display:none}
 .stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
@@ -406,7 +407,7 @@ footer a:hover{color:var(--ink)}
 <div class="spot" aria-hidden="true"></div>
 
 
-<div class="stage" id="stage" role="region" aria-roledescription="carousel" aria-label="Selected work, slider view">
+<div class="stage" id="stage" tabindex="-1" role="region" aria-roledescription="carousel" aria-label="Selected work, slider view">
   <canvas id="gl" aria-hidden="true"></canvas>
   <div class="hud tl"><a href="#top" data-slide="0">Muhammed Salim</a></div>
   <div class="hud tc">
@@ -420,7 +421,7 @@ footer a:hover{color:var(--ink)}
   <p class="ghost" aria-hidden="true"><b id="gno">00</b><span id="gk">Intro</span></p>
   <div class="mid">
     <div class="art" id="art" aria-hidden="true"></div>
-    <h2 class="big" id="big" tabindex="0"></h2>
+    <h2 class="big" id="big"></h2>
     <p class="cat" id="cat"></p>
     <p class="desc" id="desc"></p>
     <div class="acts">
@@ -965,7 +966,7 @@ footer a:hover{color:var(--ink)}
     var slider=m==='slider'&&!!gl;
     root.classList.toggle('slider',slider);
     try{localStorage.setItem('view',slider?'slider':'list')}catch(e){}
-    if(slider){start();big.focus({preventScroll:true})}
+    if(slider){start();stage.focus({preventScroll:true})}
     else{
       stop();dispatchEvent(new Event('resize'));
       var el=target&&d.getElementById(target);
@@ -1016,7 +1017,6 @@ footer a:hover{color:var(--ink)}
     if(k==='ArrowDown'||k==='ArrowRight'||k==='PageDown'||k===' '){e.preventDefault();go(cur+1)}
     else if(k==='ArrowUp'||k==='ArrowLeft'||k==='PageUp'){e.preventDefault();go(cur-1)}
     else if(k==='Home'){go(0)}else if(k==='End'){go(N-1)}
-    else if(k==='Enter'&&d.activeElement===big){act()}
     else if(k==='Escape'){setMode('list')}
   });
   var ty=null,tx=null;
